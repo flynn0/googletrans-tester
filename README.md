@@ -2,7 +2,7 @@
 
 [![Test Implementations Matrix](https://github.com/flynn0/googletrans-tester/actions/workflows/test-implementations.yml/badge.svg)](https://github.com/flynn0/googletrans-tester/actions/workflows/test-implementations.yml)
 [![Deploy Dashboard to GitHub Pages](https://github.com/flynn0/googletrans-tester/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/flynn0/googletrans-tester/actions/workflows/deploy-pages.yml)
-[![Latest Release](https://img.shields.io/github/v/release/flynn0/googletrans-tester?color=blue)](https://github.com/flynn0/googletrans-tester/releases/tag/v0.1.5)
+[![Latest Release](https://img.shields.io/github/v/release/flynn0/googletrans-tester?color=blue)](https://github.com/flynn0/googletrans-tester/releases/tag/v0.1.6)
 
 An agentic multi-target testing harness, statistical telemetry collector, and interactive Vite dashboard for validating and comparing **all 37 major PyPI packages and forks** of the Python `googletrans` ecosystem.
 
@@ -154,6 +154,10 @@ googletrans-tester/
 ├── scripts/
 │   ├── sync_dashboard_data.py        # Synchronizer for test and stats datasets
 │   └── dev.sh                        # Development helper script
+├── worker/                           # Cloudflare Worker cron scheduler
+│   ├── wrangler.toml                 # Worker config & daily 20:17 UTC Cron Trigger
+│   ├── src/index.js                  # Dispatches GitHub Actions via workflow_dispatch
+│   └── README.md                     # Worker deployment & secret setup guide
 ├── requirements.txt                  # Core harness dependencies
 ├── requirements-harness.txt          # Runner dependencies (references requirements.txt)
 ├── tests/                            # Test suite for harness and configuration integrity
@@ -211,9 +215,9 @@ Or run everything with the helper script:
 ## 🔄 CI / GitHub Actions Workflows
 
 1. **`test-implementations.yml`**:
-   - Runs on schedule (`17 19 * * *`, daily at 19:17 UTC) and `workflow_dispatch`.
+   - Triggered daily at `20:17 UTC` (`17 20 * * *`) externally via the Cloudflare Worker in [`worker/`](./worker/README.md) calling GitHub's `workflow_dispatch` API (and supports manual runs via `workflow_dispatch`).
    - Runs test matrix across all 37 implementations and collects latest statistics.
-   - Commits updated telemetry data and automatically triggers dashboard deployment.
+   - Commits updated telemetry data and automatically builds & deploys the dashboard to GitHub Pages.
 
 2. **`deploy-pages.yml`**:
    - Runs on push to `main` and manual dispatch.

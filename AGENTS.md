@@ -89,6 +89,10 @@ googletrans-tester/
 ├── scripts/
 │   ├── sync_dashboard_data.py        # Synchronizes runner output to dashboard/public/results.json
 │   └── dev.sh                        # Development helper script
+├── worker/                           # Cloudflare Worker external cron trigger
+│   ├── wrangler.toml                 # Worker configuration & daily 20:17 UTC Cron Trigger
+│   ├── src/index.js                  # Dispatches GitHub Actions via workflow_dispatch
+│   └── README.md                     # Worker deployment & secret setup guide
 ├── tests/                            # Unit test suite for harness and config integrity
 ├── requirements.txt                  # Core harness dependencies
 ├── requirements-harness.txt          # Runner dependencies (references requirements.txt)
@@ -139,7 +143,7 @@ npm run preview
 ## 🔄 CI / GitHub Actions Workflows
 
 1. **`test-implementations.yml` (`.github/workflows/test-implementations.yml`)**:
-   - Runs on schedule (`17 19 * * *`, daily at 19:17 UTC) and `workflow_dispatch`.
+   - Triggered daily at `20:17 UTC` (`17 20 * * *`) externally via the Cloudflare Worker in `worker/` calling GitHub's `workflow_dispatch` API (and supports manual runs via `workflow_dispatch`).
    - Runs test matrix across implementations and collects latest statistics.
    - Commits updated `data/latest_results.json` and triggers dashboard deployment.
 

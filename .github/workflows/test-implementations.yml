@@ -1,12 +1,11 @@
 name: Test Implementations Matrix
 
+# Triggered daily at 20:17 UTC by Cloudflare Worker (worker/) via workflow_dispatch
 on:
-  schedule:
-    - cron: "17 14 * * *"
   workflow_dispatch:
     inputs:
       target_package:
-        description: "Specific package to test (leave blank for all 27 packages)"
+        description: "Specific package to test (leave blank for all 37 packages)"
         required: false
         type: string
         default: ""

@@ -1,0 +1,15 @@
+name = "googletrans-tester-trigger"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[observability]
+enabled = true
+
+[triggers]
+crons = ["17 20 * * *"]
+
+[vars]
+GITHUB_OWNER = "flynn0"
+GITHUB_REPO = "googletrans-tester"
+GITHUB_WORKFLOW = "test-implementations.yml"
+GITHUB_REF = "main"
