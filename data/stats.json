@@ -15,7 +15,7 @@
     "downloads_last_month": 1008863,
     "downloads_last_week": 117587,
     "downloads_last_day": 19791,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletrans-curl": {
     "package_id": "googletrans-curl",
@@ -33,7 +33,7 @@
     "downloads_last_month": 1074,
     "downloads_last_week": 187,
     "downloads_last_day": 31,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletrans-py": {
     "package_id": "googletrans-py",
@@ -51,7 +51,7 @@
     "downloads_last_month": 73108,
     "downloads_last_week": 8320,
     "downloads_last_day": 1225,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletrans-py39": {
     "package_id": "googletrans-py39",
@@ -69,7 +69,7 @@
     "downloads_last_month": 292,
     "downloads_last_week": 68,
     "downloads_last_day": 12,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletrans-python": {
     "package_id": "googletrans-python",
@@ -87,7 +87,7 @@
     "downloads_last_month": 165,
     "downloads_last_week": 46,
     "downloads_last_day": 17,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletrans-sw": {
     "package_id": "googletrans-sw",
@@ -105,7 +105,7 @@
     "downloads_last_month": 25,
     "downloads_last_week": 4,
     "downloads_last_day": 2,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletrans-wheel": {
     "package_id": "googletrans-wheel",
@@ -123,7 +123,7 @@
     "downloads_last_month": 26,
     "downloads_last_week": 5,
     "downloads_last_day": 1,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletrans-di": {
     "package_id": "googletrans-di",
@@ -141,7 +141,7 @@
     "downloads_last_month": 1670,
     "downloads_last_week": 87,
     "downloads_last_day": 1,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletrans-modified": {
     "package_id": "googletrans-modified",
@@ -159,7 +159,7 @@
     "downloads_last_month": 27,
     "downloads_last_week": 4,
     "downloads_last_day": 1,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "py-googletrans": {
     "package_id": "py-googletrans",
@@ -177,7 +177,7 @@
     "downloads_last_month": 3152,
     "downloads_last_week": 757,
     "downloads_last_day": 78,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletrans-wheel2-py": {
     "package_id": "googletrans-wheel2-py",
@@ -195,7 +195,7 @@
     "downloads_last_month": 23,
     "downloads_last_week": 3,
     "downloads_last_day": 1,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletrans-temp": {
     "package_id": "googletrans-temp",
@@ -213,7 +213,7 @@
     "downloads_last_month": 32,
     "downloads_last_week": 7,
     "downloads_last_day": 3,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletrans2": {
     "package_id": "googletrans2",
@@ -231,7 +231,7 @@
     "downloads_last_month": 54,
     "downloads_last_week": 7,
     "downloads_last_day": 2,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletrans2020": {
     "package_id": "googletrans2020",
@@ -249,7 +249,7 @@
     "downloads_last_month": 38,
     "downloads_last_week": 8,
     "downloads_last_day": 3,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletransapi": {
     "package_id": "googletransapi",
@@ -267,7 +267,7 @@
     "downloads_last_month": 33,
     "downloads_last_week": 12,
     "downloads_last_day": 4,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletransfork": {
     "package_id": "googletransfork",
@@ -285,7 +285,7 @@
     "downloads_last_month": 30,
     "downloads_last_week": 7,
     "downloads_last_day": 1,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletranslate": {
     "package_id": "googletranslate",
@@ -303,7 +303,7 @@
     "downloads_last_month": 8,
     "downloads_last_week": 5,
     "downloads_last_day": 1,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletranslate-neon-plugin": {
     "package_id": "googletranslate-neon-plugin",
@@ -321,7 +321,7 @@
     "downloads_last_month": 19,
     "downloads_last_week": 5,
     "downloads_last_day": 2,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletranslate-python": {
     "package_id": "googletranslate-python",
@@ -339,7 +339,7 @@
     "downloads_last_month": 100,
     "downloads_last_week": 29,
     "downloads_last_day": 3,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletranslator-new": {
     "package_id": "googletranslator-new",
@@ -357,7 +357,7 @@
     "downloads_last_month": 36,
     "downloads_last_week": 9,
     "downloads_last_day": 2,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletranswheel2": {
     "package_id": "googletranswheel2",
@@ -375,7 +375,7 @@
     "downloads_last_month": 21,
     "downloads_last_week": 4,
     "downloads_last_day": 2,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "googletransx": {
     "package_id": "googletransx",
@@ -393,7 +393,7 @@
     "downloads_last_month": 2404,
     "downloads_last_week": 562,
     "downloads_last_day": 88,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "vtrans": {
     "package_id": "vtrans",
@@ -411,7 +411,7 @@
     "downloads_last_month": 12,
     "downloads_last_week": 1,
     "downloads_last_day": 0,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "Flask-Googletrans": {
     "package_id": "Flask-Googletrans",
@@ -429,7 +429,7 @@
     "downloads_last_month": 0,
     "downloads_last_week": 0,
     "downloads_last_day": 0,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "simple-googletrans": {
     "package_id": "simple-googletrans",
@@ -447,7 +447,7 @@
     "downloads_last_month": 1612,
     "downloads_last_week": 94,
     "downloads_last_day": 2,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "py-googletrans-html": {
     "package_id": "py-googletrans-html",
@@ -465,7 +465,7 @@
     "downloads_last_month": 30,
     "downloads_last_week": 7,
     "downloads_last_day": 2,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "ggtrans": {
     "package_id": "ggtrans",
@@ -483,7 +483,7 @@
     "downloads_last_month": 17,
     "downloads_last_week": 4,
     "downloads_last_day": 1,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "paraphrase-googletranslate": {
     "package_id": "paraphrase-googletranslate",
@@ -501,7 +501,7 @@
     "downloads_last_month": 47,
     "downloads_last_week": 14,
     "downloads_last_day": 2,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "SmallGoogleTranslator": {
     "package_id": "SmallGoogleTranslator",
@@ -519,7 +519,7 @@
     "downloads_last_month": 0,
     "downloads_last_week": 0,
     "downloads_last_day": 0,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "cloud-translator": {
     "package_id": "cloud-translator",
@@ -537,7 +537,7 @@
     "downloads_last_month": 25,
     "downloads_last_week": 6,
     "downloads_last_day": 1,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "gotranslate": {
     "package_id": "gotranslate",
@@ -555,7 +555,7 @@
     "downloads_last_month": 19,
     "downloads_last_week": 1,
     "downloads_last_day": 0,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "unlimited-machine-translator": {
     "package_id": "unlimited-machine-translator",
@@ -570,10 +570,10 @@
     "downloads_lifetime": 16000,
     "downloads_2026": 440,
     "downloads_2026_with_mirrors": 1369,
-    "downloads_last_month": 0,
-    "downloads_last_week": 0,
+    "downloads_last_month": 47,
+    "downloads_last_week": 14,
     "downloads_last_day": 0,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "mintrans": {
     "package_id": "mintrans",
@@ -591,7 +591,7 @@
     "downloads_last_month": 74,
     "downloads_last_week": 24,
     "downloads_last_day": 1,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "freetrans-py": {
     "package_id": "freetrans-py",
@@ -609,7 +609,7 @@
     "downloads_last_month": 534,
     "downloads_last_week": 127,
     "downloads_last_day": 21,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "py-trans": {
     "package_id": "py-trans",
@@ -627,7 +627,7 @@
     "downloads_last_month": 239,
     "downloads_last_week": 21,
     "downloads_last_day": 2,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "google-translate-py": {
     "package_id": "google-translate-py",
@@ -645,7 +645,7 @@
     "downloads_last_month": 53,
     "downloads_last_week": 11,
     "downloads_last_day": 3,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   },
   "python-translator": {
     "package_id": "python-translator",
@@ -663,6 +663,6 @@
     "downloads_last_month": 208,
     "downloads_last_week": 45,
     "downloads_last_day": 8,
-    "fetched_at": "2026-12-02T12:27:08.069631+00:00"
+    "fetched_at": "2026-12-02T20:17:18.676217+00:00"
   }
 }
