@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:23:15.835643+00:00",
+  "generated_at": "2026-12-05T20:21:31.009089+00:00",
   "metadata": {
     "title": "Googletrans Implementations & Forks Live Matrix",
     "version": "v0.1.6",
@@ -18,10 +18,10 @@
     "defunct_count": 5,
     "active_packages": 32,
     "pass_rate": 29.7,
-    "total_downloads_lifetime": 105308922,
-    "total_downloads_2026": 16738198,
-    "total_downloads_last_month": 965662,
-    "total_historical_runs": 81,
+    "total_downloads_lifetime": 105308949,
+    "total_downloads_2026": 16448482,
+    "total_downloads_last_month": 903231,
+    "total_historical_runs": 82,
     "trend_summary": {
       "stable": 37,
       "regressed": 0,
@@ -757,6 +757,15 @@
       "failed_count": 26,
       "pass_rate": 29.7,
       "source": "matrix_results_sync"
+    },
+    {
+      "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+      "timestamp": "2026-12-05T20:21:30.821162+00:00",
+      "total_packages": 37,
+      "passed_count": 11,
+      "failed_count": 26,
+      "pass_rate": 29.7,
+      "source": "matrix_results_sync"
     }
   ],
   "packages": [
@@ -775,17 +784,17 @@
       "latest_release_date": "2022-04-13T14:48:07.745362Z",
       "downloads": {
         "lifetime": 2000000,
-        "year_2026": 487504,
-        "year_2026_with_mirrors": 488542,
-        "last_month": 73298,
-        "last_week": 8491,
-        "last_day": 1426
+        "year_2026": 486881,
+        "year_2026_with_mirrors": 487920,
+        "last_month": 72011,
+        "last_week": 8408,
+        "last_day": 1366
       },
       "test_result": {
         "status": "passed",
         "api_type": "sync",
         "module_name": "googletrans",
-        "elapsed_sec": 9.59,
+        "elapsed_sec": 6.51,
         "error_summary": null,
         "tests": {
           "packaging": {
@@ -798,14 +807,14 @@
           },
           "translate_en_de": {
             "status": "passed",
-            "latency_ms": 1024.12,
+            "latency_ms": 1386.55,
             "result": "Hallo Welt",
             "error": null,
             "details": "Verified sync (Translator) implementation"
           },
           "detect_language": {
             "status": "passed",
-            "latency_ms": 599.93,
+            "latency_ms": 87.11,
             "result": "fr",
             "error": null
           }
@@ -818,22 +827,22 @@
             "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (Translator)",
             "translate_status": "passed",
-            "translate_latency_ms": 1024.12,
+            "translate_latency_ms": 1386.55,
             "translate_result": "Hallo Welt",
             "detect_status": "passed",
-            "detect_latency_ms": 599.93,
+            "detect_latency_ms": 87.11,
             "detect_result": "fr",
             "error": null
           }
         }
       },
       "reliability": {
-        "percentage": 91.8,
-        "total_runs": 73,
-        "passed_runs": 67,
+        "percentage": 91.9,
+        "total_runs": 74,
+        "passed_runs": 68,
         "failed_runs": 6,
         "trend": "stable",
-        "avg_latency_ms": 966.3
+        "avg_latency_ms": 972.0
       },
       "history": [
         {
@@ -3129,6 +3138,38 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "passed",
+          "version": "4.0.0",
+          "api_type": "sync",
+          "latency_ms": 1386.55,
+          "error_summary": null,
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 4.0.0"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletrans (version: 4.0.0)"
+            },
+            "translate_en_de": {
+              "status": "passed",
+              "latency_ms": 1386.55,
+              "result": "Hallo Welt",
+              "error": null,
+              "details": "Verified sync (Translator) implementation"
+            },
+            "detect_language": {
+              "status": "passed",
+              "latency_ms": 87.11,
+              "result": "fr",
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -3147,17 +3188,17 @@
       "latest_release_date": "2023-11-13T02:46:32.237218Z",
       "downloads": {
         "lifetime": 26000,
-        "year_2026": 1558,
-        "year_2026_with_mirrors": 2520,
-        "last_month": 244,
-        "last_week": 29,
+        "year_2026": 1532,
+        "year_2026_with_mirrors": 2484,
+        "last_month": 239,
+        "last_week": 26,
         "last_day": 0
       },
       "test_result": {
         "status": "passed",
         "api_type": "async, sync",
         "module_name": "py_trans",
-        "elapsed_sec": 8.36,
+        "elapsed_sec": 5.46,
         "error_summary": null,
         "tests": {
           "packaging": {
@@ -3170,14 +3211,14 @@
           },
           "translate_en_de": {
             "status": "passed",
-            "latency_ms": 62.9,
+            "latency_ms": 101.43,
             "result": "Hallo Welt",
             "error": null,
             "details": "Verified both async (Async_PyTranslator) and sync (PyTranslator) implementations"
           },
           "detect_language": {
             "status": "passed",
-            "latency_ms": 248.28,
+            "latency_ms": 130.84,
             "result": "en",
             "error": null
           }
@@ -3190,10 +3231,10 @@
             "call_syntax": "translator = Translator(); res = await translator.google('Hello world', dest='de')",
             "notes": "Asynchronous implementation via Async_PyTranslator",
             "translate_status": "passed",
-            "translate_latency_ms": 62.9,
+            "translate_latency_ms": 101.43,
             "translate_result": "Hallo Welt",
             "detect_status": "passed",
-            "detect_latency_ms": 248.28,
+            "detect_latency_ms": 130.84,
             "detect_result": "en",
             "error": null
           },
@@ -3204,10 +3245,10 @@
             "call_syntax": "translator = PyTranslator(); res = translator.google('Hello world', dest='de')",
             "notes": "Synchronous implementation (PyTranslator)",
             "translate_status": "passed",
-            "translate_latency_ms": 60.23,
+            "translate_latency_ms": 99.2,
             "translate_result": "Hallo Welt",
             "detect_status": "passed",
-            "detect_latency_ms": 185.1,
+            "detect_latency_ms": 128.77,
             "detect_result": "en",
             "error": null
           }
@@ -3215,11 +3256,11 @@
       },
       "reliability": {
         "percentage": 100.0,
-        "total_runs": 34,
-        "passed_runs": 34,
+        "total_runs": 35,
+        "passed_runs": 35,
         "failed_runs": 0,
         "trend": "stable",
-        "avg_latency_ms": 98.1
+        "avg_latency_ms": 98.2
       },
       "history": [
         {
@@ -4309,6 +4350,38 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "passed",
+          "version": "0.6.1",
+          "api_type": "async, sync",
+          "latency_ms": 101.43,
+          "error_summary": null,
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 0.6.1"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported py_trans (version: v0.6.1)"
+            },
+            "translate_en_de": {
+              "status": "passed",
+              "latency_ms": 101.43,
+              "result": "Hallo Welt",
+              "error": null,
+              "details": "Verified both async (Async_PyTranslator) and sync (PyTranslator) implementations"
+            },
+            "detect_language": {
+              "status": "passed",
+              "latency_ms": 130.84,
+              "result": "en",
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -4327,17 +4400,17 @@
       "latest_release_date": "2023-12-04T04:43:56.370356Z",
       "downloads": {
         "lifetime": 24000,
-        "year_2026": 4092,
-        "year_2026_with_mirrors": 4451,
-        "last_month": 324,
-        "last_week": 124,
-        "last_day": 38
+        "year_2026": 4085,
+        "year_2026_with_mirrors": 4444,
+        "last_month": 313,
+        "last_week": 119,
+        "last_day": 7
       },
       "test_result": {
         "status": "passed",
         "api_type": "sync",
         "module_name": "googletrans",
-        "elapsed_sec": 8.82,
+        "elapsed_sec": 5.45,
         "error_summary": null,
         "tests": {
           "packaging": {
@@ -4350,14 +4423,14 @@
           },
           "translate_en_de": {
             "status": "passed",
-            "latency_ms": 687.4,
+            "latency_ms": 205.09,
             "result": "Hallo Welt",
             "error": null,
             "details": "Verified sync (Translator) implementation"
           },
           "detect_language": {
             "status": "passed",
-            "latency_ms": 85.0,
+            "latency_ms": 108.12,
             "result": "fr",
             "error": null
           }
@@ -4370,22 +4443,22 @@
             "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (Translator)",
             "translate_status": "passed",
-            "translate_latency_ms": 687.4,
+            "translate_latency_ms": 205.09,
             "translate_result": "Hallo Welt",
             "detect_status": "passed",
-            "detect_latency_ms": 85.0,
+            "detect_latency_ms": 108.12,
             "detect_result": "fr",
             "error": null
           }
         }
       },
       "reliability": {
-        "percentage": 90.4,
-        "total_runs": 73,
-        "passed_runs": 66,
+        "percentage": 90.5,
+        "total_runs": 74,
+        "passed_runs": 67,
         "failed_runs": 7,
         "trend": "stable",
-        "avg_latency_ms": 806.6
+        "avg_latency_ms": 798.5
       },
       "history": [
         {
@@ -6680,6 +6753,38 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "passed",
+          "version": "4.0.2",
+          "api_type": "sync",
+          "latency_ms": 205.09,
+          "error_summary": null,
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 4.0.2"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletrans (version: 4.0.2)"
+            },
+            "translate_en_de": {
+              "status": "passed",
+              "latency_ms": 205.09,
+              "result": "Hallo Welt",
+              "error": null,
+              "details": "Verified sync (Translator) implementation"
+            },
+            "detect_language": {
+              "status": "passed",
+              "latency_ms": 108.12,
+              "result": "fr",
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -6698,17 +6803,17 @@
       "latest_release_date": "2024-12-13T03:20:41.372234Z",
       "downloads": {
         "lifetime": 8000,
-        "year_2026": 419,
-        "year_2026_with_mirrors": 1089,
-        "last_month": 77,
-        "last_week": 28,
-        "last_day": 3
+        "year_2026": 391,
+        "year_2026_with_mirrors": 1063,
+        "last_month": 75,
+        "last_week": 24,
+        "last_day": 0
       },
       "test_result": {
         "status": "passed",
         "api_type": "async, sync",
         "module_name": "mintrans",
-        "elapsed_sec": 12.38,
+        "elapsed_sec": 9.29,
         "error_summary": null,
         "tests": {
           "packaging": {
@@ -6721,7 +6826,7 @@
           },
           "translate_en_de": {
             "status": "passed",
-            "latency_ms": 436.14,
+            "latency_ms": 355.65,
             "result": "Hallo Welt",
             "error": null,
             "details": "Verified sync (GoogleTranslator) implementation"
@@ -6741,7 +6846,7 @@
             "call_syntax": "translator = Translator(); res = await translator.translate('Hello world', to_lang='de')",
             "notes": "Asynchronous implementation via AsyncGoogleTranslator",
             "translate_status": "failed",
-            "translate_latency_ms": 4355.22,
+            "translate_latency_ms": 3931.84,
             "translate_result": null,
             "detect_status": "skipped",
             "detect_latency_ms": 0.01,
@@ -6756,7 +6861,7 @@
             "call_syntax": "translator = GoogleTranslator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (GoogleTranslator)",
             "translate_status": "passed",
-            "translate_latency_ms": 436.14,
+            "translate_latency_ms": 355.65,
             "translate_result": "Hallo Welt",
             "detect_status": "passed",
             "detect_latency_ms": 0.01,
@@ -6766,12 +6871,12 @@
         }
       },
       "reliability": {
-        "percentage": 91.1,
-        "total_runs": 45,
-        "passed_runs": 41,
+        "percentage": 91.3,
+        "total_runs": 46,
+        "passed_runs": 42,
         "failed_runs": 4,
         "trend": "stable",
-        "avg_latency_ms": 962.4
+        "avg_latency_ms": 949.2
       },
       "history": [
         {
@@ -8210,6 +8315,38 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "passed",
+          "version": "1.1.0",
+          "api_type": "async, sync",
+          "latency_ms": 355.65,
+          "error_summary": null,
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 1.1.0"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported mintrans (version: unknown)"
+            },
+            "translate_en_de": {
+              "status": "passed",
+              "latency_ms": 355.65,
+              "result": "Hallo Welt",
+              "error": null,
+              "details": "Verified sync (GoogleTranslator) implementation"
+            },
+            "detect_language": {
+              "status": "passed",
+              "latency_ms": 0.01,
+              "result": "en",
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -8228,17 +8365,17 @@
       "latest_release_date": "2024-09-22T03:03:58.364887Z",
       "downloads": {
         "lifetime": 6000,
-        "year_2026": 169,
-        "year_2026_with_mirrors": 747,
-        "last_month": 31,
-        "last_week": 10,
-        "last_day": 3
+        "year_2026": 147,
+        "year_2026_with_mirrors": 724,
+        "last_month": 29,
+        "last_week": 8,
+        "last_day": 2
       },
       "test_result": {
         "status": "passed",
         "api_type": "sync",
         "module_name": "googletrans",
-        "elapsed_sec": 8.59,
+        "elapsed_sec": 5.52,
         "error_summary": null,
         "tests": {
           "packaging": {
@@ -8251,14 +8388,14 @@
           },
           "translate_en_de": {
             "status": "passed",
-            "latency_ms": 247.36,
+            "latency_ms": 83.58,
             "result": "Hallo Welt",
             "error": null,
             "details": "Verified sync (Translator) implementation"
           },
           "detect_language": {
             "status": "passed",
-            "latency_ms": 78.14,
+            "latency_ms": 154.47,
             "result": "fr",
             "error": null
           }
@@ -8271,10 +8408,10 @@
             "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (Translator)",
             "translate_status": "passed",
-            "translate_latency_ms": 247.36,
+            "translate_latency_ms": 83.58,
             "translate_result": "Hallo Welt",
             "detect_status": "passed",
-            "detect_latency_ms": 78.14,
+            "detect_latency_ms": 154.47,
             "detect_result": "fr",
             "error": null
           }
@@ -8282,11 +8419,11 @@
       },
       "reliability": {
         "percentage": 100.0,
-        "total_runs": 61,
-        "passed_runs": 61,
+        "total_runs": 62,
+        "passed_runs": 62,
         "failed_runs": 0,
         "trend": "stable",
-        "avg_latency_ms": 384.8
+        "avg_latency_ms": 380.0
       },
       "history": [
         {
@@ -10215,6 +10352,38 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "passed",
+          "version": "1.0.1",
+          "api_type": "sync",
+          "latency_ms": 83.58,
+          "error_summary": null,
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 1.0.1"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletrans (version: 1.0.1)"
+            },
+            "translate_en_de": {
+              "status": "passed",
+              "latency_ms": 83.58,
+              "result": "Hallo Welt",
+              "error": null,
+              "details": "Verified sync (Translator) implementation"
+            },
+            "detect_language": {
+              "status": "passed",
+              "latency_ms": 154.47,
+              "result": "fr",
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -10233,9 +10402,9 @@
       "latest_release_date": "2024-06-19T11:46:56.381725Z",
       "downloads": {
         "lifetime": 4000,
-        "year_2026": 138,
-        "year_2026_with_mirrors": 576,
-        "last_month": 25,
+        "year_2026": 117,
+        "year_2026_with_mirrors": 551,
+        "last_month": 26,
         "last_week": 8,
         "last_day": 1
       },
@@ -10243,7 +10412,7 @@
         "status": "passed",
         "api_type": "sync",
         "module_name": "googletrans",
-        "elapsed_sec": 8.19,
+        "elapsed_sec": 5.47,
         "error_summary": null,
         "tests": {
           "packaging": {
@@ -10256,14 +10425,14 @@
           },
           "translate_en_de": {
             "status": "passed",
-            "latency_ms": 76.07,
+            "latency_ms": 174.46,
             "result": "Hallo Welt",
             "error": null,
             "details": "Verified sync (Translator) implementation"
           },
           "detect_language": {
             "status": "passed",
-            "latency_ms": 71.4,
+            "latency_ms": 141.51,
             "result": "fr",
             "error": null
           }
@@ -10276,22 +10445,22 @@
             "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (Translator)",
             "translate_status": "passed",
-            "translate_latency_ms": 76.07,
+            "translate_latency_ms": 174.46,
             "translate_result": "Hallo Welt",
             "detect_status": "passed",
-            "detect_latency_ms": 71.4,
+            "detect_latency_ms": 141.51,
             "detect_result": "fr",
             "error": null
           }
         }
       },
       "reliability": {
-        "percentage": 90.4,
-        "total_runs": 73,
-        "passed_runs": 66,
+        "percentage": 90.5,
+        "total_runs": 74,
+        "passed_runs": 67,
         "failed_runs": 7,
         "trend": "stable",
-        "avg_latency_ms": 1454.8
+        "avg_latency_ms": 1437.5
       },
       "history": [
         {
@@ -12586,6 +12755,38 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "passed",
+          "version": "4.0.1",
+          "api_type": "sync",
+          "latency_ms": 174.46,
+          "error_summary": null,
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 4.0.1"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletrans (version: 4.0.1)"
+            },
+            "translate_en_de": {
+              "status": "passed",
+              "latency_ms": 174.46,
+              "result": "Hallo Welt",
+              "error": null,
+              "details": "Verified sync (Translator) implementation"
+            },
+            "detect_language": {
+              "status": "passed",
+              "latency_ms": 141.51,
+              "result": "fr",
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -12604,17 +12805,17 @@
       "latest_release_date": "2026-11-03T08:21:23.343695Z",
       "downloads": {
         "lifetime": 3000,
-        "year_2026": 1760,
-        "year_2026_with_mirrors": 2997,
-        "last_month": 956,
-        "last_week": 200,
-        "last_day": 33
+        "year_2026": 1789,
+        "year_2026_with_mirrors": 3035,
+        "last_month": 935,
+        "last_week": 204,
+        "last_day": 29
       },
       "test_result": {
         "status": "passed",
         "api_type": "async, sync",
         "module_name": "googletrans",
-        "elapsed_sec": 10.04,
+        "elapsed_sec": 6.26,
         "error_summary": null,
         "tests": {
           "packaging": {
@@ -12627,14 +12828,14 @@
           },
           "translate_en_de": {
             "status": "passed",
-            "latency_ms": 417.02,
+            "latency_ms": 391.71,
             "result": "Hallo Welt",
             "error": null,
             "details": "Verified both async (Translator) and sync (SyncTranslator) implementations"
           },
           "detect_language": {
             "status": "passed",
-            "latency_ms": 39.33,
+            "latency_ms": 74.45,
             "result": "fr",
             "error": null
           }
@@ -12647,10 +12848,10 @@
             "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous drop-in replacement compatible with older googletrans v3.x workflows",
             "translate_status": "passed",
-            "translate_latency_ms": 721.3,
+            "translate_latency_ms": 126.53,
             "translate_result": "Hallo Welt",
             "detect_status": "passed",
-            "detect_latency_ms": 220.23,
+            "detect_latency_ms": 57.21,
             "detect_result": "fr",
             "error": null
           },
@@ -12661,10 +12862,10 @@
             "call_syntax": "translator = Translator(); res = await translator.translate('Hello world', dest='de')",
             "notes": "Modern asynchronous implementation (Translator)",
             "translate_status": "passed",
-            "translate_latency_ms": 417.02,
+            "translate_latency_ms": 391.71,
             "translate_result": "Hallo Welt",
             "detect_status": "passed",
-            "detect_latency_ms": 39.33,
+            "detect_latency_ms": 74.45,
             "detect_result": "fr",
             "error": null
           }
@@ -12672,11 +12873,11 @@
       },
       "reliability": {
         "percentage": 100.0,
-        "total_runs": 73,
-        "passed_runs": 73,
+        "total_runs": 74,
+        "passed_runs": 74,
         "failed_runs": 0,
         "trend": "stable",
-        "avg_latency_ms": 437.6
+        "avg_latency_ms": 437.0
       },
       "history": [
         {
@@ -14984,6 +15185,38 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "passed",
+          "version": "4.1.1",
+          "api_type": "async, sync",
+          "latency_ms": 391.71,
+          "error_summary": null,
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 4.1.1"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletrans (version: 4.1.1)"
+            },
+            "translate_en_de": {
+              "status": "passed",
+              "latency_ms": 391.71,
+              "result": "Hallo Welt",
+              "error": null,
+              "details": "Verified both async (Translator) and sync (SyncTranslator) implementations"
+            },
+            "detect_language": {
+              "status": "passed",
+              "latency_ms": 74.45,
+              "result": "fr",
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -15002,8 +15235,8 @@
       "latest_release_date": "2024-06-29T13:22:07.412679Z",
       "downloads": {
         "lifetime": 3000,
-        "year_2026": 115,
-        "year_2026_with_mirrors": 345,
+        "year_2026": 109,
+        "year_2026_with_mirrors": 338,
         "last_month": 21,
         "last_week": 4,
         "last_day": 1
@@ -15012,7 +15245,7 @@
         "status": "passed",
         "api_type": "sync",
         "module_name": "googletrans",
-        "elapsed_sec": 8.88,
+        "elapsed_sec": 5.8,
         "error_summary": null,
         "tests": {
           "packaging": {
@@ -15025,14 +15258,14 @@
           },
           "translate_en_de": {
             "status": "passed",
-            "latency_ms": 343.06,
+            "latency_ms": 268.85,
             "result": "Hallo Welt",
             "error": null,
             "details": "Verified sync (Translator) implementation"
           },
           "detect_language": {
             "status": "passed",
-            "latency_ms": 549.87,
+            "latency_ms": 489.88,
             "result": "fr",
             "error": null
           }
@@ -15045,10 +15278,10 @@
             "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (Translator)",
             "translate_status": "passed",
-            "translate_latency_ms": 343.06,
+            "translate_latency_ms": 268.85,
             "translate_result": "Hallo Welt",
             "detect_status": "passed",
-            "detect_latency_ms": 549.87,
+            "detect_latency_ms": 489.88,
             "detect_result": "fr",
             "error": null
           }
@@ -15056,11 +15289,11 @@
       },
       "reliability": {
         "percentage": 100.0,
-        "total_runs": 73,
-        "passed_runs": 73,
+        "total_runs": 74,
+        "passed_runs": 74,
         "failed_runs": 0,
         "trend": "stable",
-        "avg_latency_ms": 293.9
+        "avg_latency_ms": 293.6
       },
       "history": [
         {
@@ -17361,6 +17594,38 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "passed",
+          "version": "4.0.0",
+          "api_type": "sync",
+          "latency_ms": 268.85,
+          "error_summary": null,
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 4.0.0"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletrans (version: 4.0.0)"
+            },
+            "translate_en_de": {
+              "status": "passed",
+              "latency_ms": 268.85,
+              "result": "Hallo Welt",
+              "error": null,
+              "details": "Verified sync (Translator) implementation"
+            },
+            "detect_language": {
+              "status": "passed",
+              "latency_ms": 489.88,
+              "result": "fr",
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -17379,17 +17644,17 @@
       "latest_release_date": "2024-06-29T14:10:52.101242Z",
       "downloads": {
         "lifetime": 2000,
-        "year_2026": 160,
-        "year_2026_with_mirrors": 405,
-        "last_month": 18,
+        "year_2026": 153,
+        "year_2026_with_mirrors": 397,
+        "last_month": 19,
         "last_week": 4,
-        "last_day": 0
+        "last_day": 1
       },
       "test_result": {
         "status": "passed",
         "api_type": "sync",
         "module_name": "googletranswheel2",
-        "elapsed_sec": 8.29,
+        "elapsed_sec": 5.74,
         "error_summary": null,
         "tests": {
           "packaging": {
@@ -17402,14 +17667,14 @@
           },
           "translate_en_de": {
             "status": "passed",
-            "latency_ms": 95.23,
+            "latency_ms": 496.37,
             "result": "Hallo Welt",
             "error": null,
             "details": "Verified sync (Translator) implementation"
           },
           "detect_language": {
             "status": "passed",
-            "latency_ms": 69.98,
+            "latency_ms": 94.86,
             "result": "fr",
             "error": null
           }
@@ -17422,10 +17687,10 @@
             "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (Translator)",
             "translate_status": "passed",
-            "translate_latency_ms": 95.23,
+            "translate_latency_ms": 496.37,
             "translate_result": "Hallo Welt",
             "detect_status": "passed",
-            "detect_latency_ms": 69.98,
+            "detect_latency_ms": 94.86,
             "detect_result": "fr",
             "error": null
           }
@@ -17433,11 +17698,11 @@
       },
       "reliability": {
         "percentage": 98.4,
-        "total_runs": 61,
-        "passed_runs": 60,
+        "total_runs": 62,
+        "passed_runs": 61,
         "failed_runs": 1,
         "trend": "stable",
-        "avg_latency_ms": 349.1
+        "avg_latency_ms": 351.4
       },
       "history": [
         {
@@ -19366,6 +19631,38 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "passed",
+          "version": "4.0.0",
+          "api_type": "sync",
+          "latency_ms": 496.37,
+          "error_summary": null,
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 4.0.0"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletranswheel2 (version: 4.0.0)"
+            },
+            "translate_en_de": {
+              "status": "passed",
+              "latency_ms": 496.37,
+              "result": "Hallo Welt",
+              "error": null,
+              "details": "Verified sync (Translator) implementation"
+            },
+            "detect_language": {
+              "status": "passed",
+              "latency_ms": 94.86,
+              "result": "fr",
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -19384,17 +19681,17 @@
       "latest_release_date": "2026-03-20T12:00:27.235161Z",
       "downloads": {
         "lifetime": 1000,
-        "year_2026": 142,
-        "year_2026_with_mirrors": 548,
-        "last_month": 14,
+        "year_2026": 124,
+        "year_2026_with_mirrors": 523,
+        "last_month": 13,
         "last_week": 1,
-        "last_day": 0
+        "last_day": 1
       },
       "test_result": {
         "status": "passed",
         "api_type": "sync",
         "module_name": "gtranslate",
-        "elapsed_sec": 7.72,
+        "elapsed_sec": 4.88,
         "error_summary": null,
         "tests": {
           "packaging": {
@@ -19407,14 +19704,14 @@
           },
           "translate_en_de": {
             "status": "passed",
-            "latency_ms": 57.18,
+            "latency_ms": 39.57,
             "result": "Hallo Welt",
             "error": null,
             "details": "Verified sync (GoogleTranslator) implementation"
           },
           "detect_language": {
             "status": "passed",
-            "latency_ms": 79.18,
+            "latency_ms": 43.8,
             "result": "fr",
             "error": null
           }
@@ -19427,22 +19724,22 @@
             "call_syntax": "translator = GoogleTranslator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (GoogleTranslator)",
             "translate_status": "passed",
-            "translate_latency_ms": 57.18,
+            "translate_latency_ms": 39.57,
             "translate_result": "Hallo Welt",
             "detect_status": "passed",
-            "detect_latency_ms": 79.18,
+            "detect_latency_ms": 43.8,
             "detect_result": "fr",
             "error": null
           }
         }
       },
       "reliability": {
-        "percentage": 91.5,
-        "total_runs": 47,
-        "passed_runs": 43,
+        "percentage": 91.7,
+        "total_runs": 48,
+        "passed_runs": 44,
         "failed_runs": 4,
         "trend": "stable",
-        "avg_latency_ms": 129.0
+        "avg_latency_ms": 127.1
       },
       "history": [
         {
@@ -20933,6 +21230,38 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "passed",
+          "version": "1.0.0",
+          "api_type": "sync",
+          "latency_ms": 39.57,
+          "error_summary": null,
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 1.0.0"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported gtranslate (version: 1.0.0)"
+            },
+            "translate_en_de": {
+              "status": "passed",
+              "latency_ms": 39.57,
+              "result": "Hallo Welt",
+              "error": null,
+              "details": "Verified sync (GoogleTranslator) implementation"
+            },
+            "detect_language": {
+              "status": "passed",
+              "latency_ms": 43.8,
+              "result": "fr",
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -20950,18 +21279,18 @@
       "latest_release": "0.1.0",
       "latest_release_date": "2026-11-04T03:22:22.088626Z",
       "downloads": {
-        "lifetime": 922,
-        "year_2026": 562,
-        "year_2026_with_mirrors": 919,
-        "last_month": 562,
-        "last_week": 132,
-        "last_day": 14
+        "lifetime": 949,
+        "year_2026": 578,
+        "year_2026_with_mirrors": 946,
+        "last_month": 461,
+        "last_week": 135,
+        "last_day": 16
       },
       "test_result": {
         "status": "passed",
         "api_type": "async, sync",
         "module_name": "freetrans",
-        "elapsed_sec": 9.35,
+        "elapsed_sec": 6.24,
         "error_summary": null,
         "tests": {
           "packaging": {
@@ -20974,14 +21303,14 @@
           },
           "translate_en_de": {
             "status": "passed",
-            "latency_ms": 164.37,
+            "latency_ms": 55.72,
             "result": "Hallo Welt",
             "error": null,
             "details": "Verified both async (Translator) and sync (SyncTranslator) implementations"
           },
           "detect_language": {
             "status": "passed",
-            "latency_ms": 82.37,
+            "latency_ms": 139.3,
             "result": "fr",
             "error": null
           }
@@ -20994,10 +21323,10 @@
             "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous drop-in replacement compatible with older googletrans v3.x workflows",
             "translate_status": "passed",
-            "translate_latency_ms": 250.57,
+            "translate_latency_ms": 169.77,
             "translate_result": "Hallo Welt",
             "detect_status": "passed",
-            "detect_latency_ms": 232.33,
+            "detect_latency_ms": 50.78,
             "detect_result": "fr",
             "error": null
           },
@@ -21008,10 +21337,10 @@
             "call_syntax": "translator = Translator(); res = await translator.translate('Hello world', dest='de')",
             "notes": "Modern asynchronous implementation (Translator)",
             "translate_status": "passed",
-            "translate_latency_ms": 164.37,
+            "translate_latency_ms": 55.72,
             "translate_result": "Hallo Welt",
             "detect_status": "passed",
-            "detect_latency_ms": 82.37,
+            "detect_latency_ms": 139.3,
             "detect_result": "fr",
             "error": null
           }
@@ -21019,11 +21348,11 @@
       },
       "reliability": {
         "percentage": 100.0,
-        "total_runs": 35,
-        "passed_runs": 35,
+        "total_runs": 36,
+        "passed_runs": 36,
         "failed_runs": 0,
         "trend": "stable",
-        "avg_latency_ms": 278.3
+        "avg_latency_ms": 272.2
       },
       "history": [
         {
@@ -22145,6 +22474,38 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "passed",
+          "version": "0.1.0",
+          "api_type": "async, sync",
+          "latency_ms": 55.72,
+          "error_summary": null,
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 0.1.0"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported freetrans (version: 0.1.0)"
+            },
+            "translate_en_de": {
+              "status": "passed",
+              "latency_ms": 55.72,
+              "result": "Hallo Welt",
+              "error": null,
+              "details": "Verified both async (Translator) and sync (SyncTranslator) implementations"
+            },
+            "detect_language": {
+              "status": "passed",
+              "latency_ms": 139.3,
+              "result": "fr",
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -22163,17 +22524,17 @@
       "latest_release_date": "2025-01-01T14:12:00.321293Z",
       "downloads": {
         "lifetime": 101000000,
-        "year_2026": 16188692,
-        "year_2026_with_mirrors": 16200315,
-        "last_month": 882896,
-        "last_week": 119241,
-        "last_day": 17702
+        "year_2026": 15900097,
+        "year_2026_with_mirrors": 15911771,
+        "last_month": 821757,
+        "last_week": 119506,
+        "last_day": 16865
       },
       "test_result": {
         "status": "failed",
         "api_type": "async",
         "module_name": "googletrans",
-        "elapsed_sec": 10.13,
+        "elapsed_sec": 8.51,
         "error_summary": "Untranslated echo output: 'Hello world'",
         "tests": {
           "packaging": {
@@ -22186,13 +22547,13 @@
           },
           "translate_en_de": {
             "status": "failed",
-            "latency_ms": 529.32,
+            "latency_ms": 486.71,
             "result": "Hello world",
             "error": "Untranslated echo output: 'Hello world'"
           },
           "detect_language": {
             "status": "passed",
-            "latency_ms": 390.99,
+            "latency_ms": 437.72,
             "result": "en",
             "error": null
           }
@@ -22205,22 +22566,22 @@
             "call_syntax": "translator = Translator(); res = await translator.translate('Hello world', dest='de')",
             "notes": "Modern asynchronous implementation (Translator)",
             "translate_status": "failed",
-            "translate_latency_ms": 529.32,
+            "translate_latency_ms": 486.71,
             "translate_result": "Hello world",
             "detect_status": "passed",
-            "detect_latency_ms": 390.99,
+            "detect_latency_ms": 437.72,
             "detect_result": "en",
             "error": "Untranslated echo output: 'Hello world'"
           }
         }
       },
       "reliability": {
-        "percentage": 65.8,
-        "total_runs": 73,
+        "percentage": 64.9,
+        "total_runs": 74,
         "passed_runs": 48,
-        "failed_runs": 25,
+        "failed_runs": 26,
         "trend": "stable",
-        "avg_latency_ms": 576.8
+        "avg_latency_ms": 575.6
       },
       "history": [
         {
@@ -24511,6 +24872,37 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "4.0.2",
+          "api_type": "async",
+          "latency_ms": 486.71,
+          "error_summary": "Untranslated echo output: 'Hello world'",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 4.0.2"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletrans (version: 3.4.0)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 486.71,
+              "result": "Hello world",
+              "error": "Untranslated echo output: 'Hello world'"
+            },
+            "detect_language": {
+              "status": "passed",
+              "latency_ms": 437.72,
+              "result": "en",
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -24529,17 +24921,17 @@
       "latest_release_date": "2019-11-24T14:48:48.981621Z",
       "downloads": {
         "lifetime": 1000000,
-        "year_2026": 17505,
-        "year_2026_with_mirrors": 17995,
-        "last_month": 2403,
-        "last_week": 577,
-        "last_day": 69
+        "year_2026": 17433,
+        "year_2026_with_mirrors": 17922,
+        "last_month": 2429,
+        "last_week": 590,
+        "last_day": 90
       },
       "test_result": {
         "status": "failed",
         "api_type": "sync",
         "module_name": "googletransx",
-        "elapsed_sec": 8.13,
+        "elapsed_sec": 5.33,
         "error_summary": "AttributeError: 'NoneType' object has no attribute 'group'",
         "tests": {
           "packaging": {
@@ -24552,13 +24944,13 @@
           },
           "translate_en_de": {
             "status": "failed",
-            "latency_ms": 268.72,
+            "latency_ms": 299.11,
             "result": null,
             "error": "AttributeError: 'NoneType' object has no attribute 'group'"
           },
           "detect_language": {
             "status": "failed",
-            "latency_ms": 248.39,
+            "latency_ms": 235.76,
             "result": null,
             "error": "AttributeError: 'NoneType' object has no attribute 'group'"
           }
@@ -24571,10 +24963,10 @@
             "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (Translator)",
             "translate_status": "failed",
-            "translate_latency_ms": 268.72,
+            "translate_latency_ms": 299.11,
             "translate_result": null,
             "detect_status": "failed",
-            "detect_latency_ms": 248.39,
+            "detect_latency_ms": 235.76,
             "detect_result": null,
             "error": "AttributeError: 'NoneType' object has no attribute 'group'",
             "detect_error": "AttributeError: 'NoneType' object has no attribute 'group'"
@@ -24583,11 +24975,11 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 61,
+        "total_runs": 62,
         "passed_runs": 0,
-        "failed_runs": 61,
+        "failed_runs": 62,
         "trend": "stable",
-        "avg_latency_ms": 259.5
+        "avg_latency_ms": 260.1
       },
       "history": [
         {
@@ -26480,6 +26872,37 @@
               "error": "AttributeError: 'NoneType' object has no attribute 'group'"
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "2.4.2",
+          "api_type": "sync",
+          "latency_ms": 299.11,
+          "error_summary": "AttributeError: 'NoneType' object has no attribute 'group'",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 2.4.2"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletransx (version: 2.4.2)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 299.11,
+              "result": null,
+              "error": "AttributeError: 'NoneType' object has no attribute 'group'"
+            },
+            "detect_language": {
+              "status": "failed",
+              "latency_ms": 235.76,
+              "result": null,
+              "error": "AttributeError: 'NoneType' object has no attribute 'group'"
+            }
+          }
         }
       ]
     },
@@ -26498,17 +26921,17 @@
       "latest_release_date": "2018-10-07T08:43:22.335625Z",
       "downloads": {
         "lifetime": 317000,
-        "year_2026": 388,
-        "year_2026_with_mirrors": 599,
-        "last_month": 50,
-        "last_week": 8,
-        "last_day": 0
+        "year_2026": 381,
+        "year_2026_with_mirrors": 589,
+        "last_month": 46,
+        "last_week": 7,
+        "last_day": 1
       },
       "test_result": {
         "status": "failed",
         "api_type": "sync",
         "module_name": "googletrans",
-        "elapsed_sec": 8.0,
+        "elapsed_sec": 5.25,
         "error_summary": "IndexError: list index out of range",
         "tests": {
           "packaging": {
@@ -26521,13 +26944,13 @@
           },
           "translate_en_de": {
             "status": "failed",
-            "latency_ms": 266.04,
+            "latency_ms": 273.44,
             "result": null,
             "error": "IndexError: list index out of range"
           },
           "detect_language": {
             "status": "failed",
-            "latency_ms": 224.74,
+            "latency_ms": 164.45,
             "result": null,
             "error": "IndexError: list index out of range"
           }
@@ -26540,10 +26963,10 @@
             "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (Translator)",
             "translate_status": "failed",
-            "translate_latency_ms": 266.04,
+            "translate_latency_ms": 273.44,
             "translate_result": null,
             "detect_status": "failed",
-            "detect_latency_ms": 224.74,
+            "detect_latency_ms": 164.45,
             "detect_result": null,
             "error": "IndexError: list index out of range",
             "detect_error": "IndexError: list index out of range"
@@ -26552,11 +26975,11 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 61,
+        "total_runs": 62,
         "passed_runs": 0,
-        "failed_runs": 61,
+        "failed_runs": 62,
         "trend": "stable",
-        "avg_latency_ms": 254.1
+        "avg_latency_ms": 254.4
       },
       "history": [
         {
@@ -28449,6 +28872,37 @@
               "error": "IndexError: list index out of range"
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "2.3.0",
+          "api_type": "sync",
+          "latency_ms": 273.44,
+          "error_summary": "IndexError: list index out of range",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 2.3.0"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletrans (version: 2.3.0)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 273.44,
+              "result": null,
+              "error": "IndexError: list index out of range"
+            },
+            "detect_language": {
+              "status": "failed",
+              "latency_ms": 164.45,
+              "result": null,
+              "error": "IndexError: list index out of range"
+            }
+          }
         }
       ]
     },
@@ -28467,17 +28921,17 @@
       "latest_release_date": "2019-09-17T07:41:06.176543Z",
       "downloads": {
         "lifetime": 157000,
-        "year_2026": 161,
-        "year_2026_with_mirrors": 690,
+        "year_2026": 138,
+        "year_2026_with_mirrors": 666,
         "last_month": 13,
-        "last_week": 2,
+        "last_week": 1,
         "last_day": 0
       },
       "test_result": {
         "status": "failed",
         "api_type": "sync",
         "module_name": "googletrans",
-        "elapsed_sec": 8.02,
+        "elapsed_sec": 5.39,
         "error_summary": "AttributeError: 'NoneType' object has no attribute 'group'",
         "tests": {
           "packaging": {
@@ -28490,13 +28944,13 @@
           },
           "translate_en_de": {
             "status": "failed",
-            "latency_ms": 253.98,
+            "latency_ms": 228.32,
             "result": null,
             "error": "AttributeError: 'NoneType' object has no attribute 'group'"
           },
           "detect_language": {
             "status": "failed",
-            "latency_ms": 283.55,
+            "latency_ms": 235.3,
             "result": null,
             "error": "AttributeError: 'NoneType' object has no attribute 'group'"
           }
@@ -28509,10 +28963,10 @@
             "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (Translator)",
             "translate_status": "failed",
-            "translate_latency_ms": 253.98,
+            "translate_latency_ms": 228.32,
             "translate_result": null,
             "detect_status": "failed",
-            "detect_latency_ms": 283.55,
+            "detect_latency_ms": 235.3,
             "detect_result": null,
             "error": "AttributeError: 'NoneType' object has no attribute 'group'",
             "detect_error": "AttributeError: 'NoneType' object has no attribute 'group'"
@@ -28521,11 +28975,11 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 61,
+        "total_runs": 62,
         "passed_runs": 0,
-        "failed_runs": 61,
+        "failed_runs": 62,
         "trend": "stable",
-        "avg_latency_ms": 262.3
+        "avg_latency_ms": 261.7
       },
       "history": [
         {
@@ -30418,6 +30872,37 @@
               "error": "AttributeError: 'NoneType' object has no attribute 'group'"
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "2.4.1",
+          "api_type": "sync",
+          "latency_ms": 228.32,
+          "error_summary": "AttributeError: 'NoneType' object has no attribute 'group'",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 2.4.1"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletrans (version: 2.4.1)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 228.32,
+              "result": null,
+              "error": "AttributeError: 'NoneType' object has no attribute 'group'"
+            },
+            "detect_language": {
+              "status": "failed",
+              "latency_ms": 235.3,
+              "result": null,
+              "error": "AttributeError: 'NoneType' object has no attribute 'group'"
+            }
+          }
         }
       ]
     },
@@ -30436,18 +30921,18 @@
       "latest_release_date": "2024-12-13T14:59:26.769903Z",
       "downloads": {
         "lifetime": 89000,
-        "year_2026": 13221,
-        "year_2026_with_mirrors": 13876,
-        "last_month": 3134,
-        "last_week": 691,
-        "last_day": 155
+        "year_2026": 13404,
+        "year_2026_with_mirrors": 14058,
+        "last_month": 3241,
+        "last_week": 775,
+        "last_day": 215
       },
       "test_result": {
         "status": "failed",
         "api_type": "unknown",
         "module_name": null,
-        "elapsed_sec": 8.04,
-        "error_summary": "Failed to import candidate modules: googletrans: cannot import name 'ProxiesTypes' from 'httpx._types' (/tmp/test_py_googletrans_ghlj0z3g/venv/lib/python3.12/site-packages/httpx/_types.py) | py_googletrans: No module named 'py_googletrans'",
+        "elapsed_sec": 5.12,
+        "error_summary": "Failed to import candidate modules: googletrans: cannot import name 'ProxiesTypes' from 'httpx._types' (/tmp/test_py_googletrans_as0wnrxy/venv/lib/python3.12/site-packages/httpx/_types.py) | py_googletrans: No module named 'py_googletrans'",
         "tests": {
           "packaging": {
             "status": "passed",
@@ -30455,7 +30940,7 @@
           },
           "import": {
             "status": "failed",
-            "details": "googletrans: cannot import name 'ProxiesTypes' from 'httpx._types' (/tmp/test_py_googletrans_ghlj0z3g/venv/lib/python3.12/site-packages/httpx/_types.py) | py_googletrans: No module named 'py_googletrans'"
+            "details": "googletrans: cannot import name 'ProxiesTypes' from 'httpx._types' (/tmp/test_py_googletrans_as0wnrxy/venv/lib/python3.12/site-packages/httpx/_types.py) | py_googletrans: No module named 'py_googletrans'"
           },
           "translate_en_de": {
             "status": "pending",
@@ -30474,9 +30959,9 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 73,
+        "total_runs": 74,
         "passed_runs": 0,
-        "failed_runs": 73,
+        "failed_runs": 74,
         "trend": "stable",
         "avg_latency_ms": null
       },
@@ -32743,6 +33228,37 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "4.0.0",
+          "api_type": "unknown",
+          "latency_ms": null,
+          "error_summary": "Failed to import candidate modules: googletrans: cannot import name 'ProxiesTypes' from 'httpx._types' (/tmp/test_py_googletrans_as0wnrxy/venv/lib/python3.12/site-packages/httpx/_types.py) | py_googletrans: No module named 'py_googletrans'",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 4.0.0"
+            },
+            "import": {
+              "status": "failed",
+              "details": "googletrans: cannot import name 'ProxiesTypes' from 'httpx._types' (/tmp/test_py_googletrans_as0wnrxy/venv/lib/python3.12/site-packages/httpx/_types.py) | py_googletrans: No module named 'py_googletrans'"
+            },
+            "translate_en_de": {
+              "status": "pending",
+              "latency_ms": null,
+              "result": null,
+              "error": null
+            },
+            "detect_language": {
+              "status": "pending",
+              "latency_ms": null,
+              "result": null,
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -32771,7 +33287,7 @@
         "status": "failed",
         "api_type": "async",
         "module_name": "flask_googletrans",
-        "elapsed_sec": 9.63,
+        "elapsed_sec": 6.37,
         "error_summary": "Untranslated echo output: 'Hello world'",
         "tests": {
           "packaging": {
@@ -32784,13 +33300,13 @@
           },
           "translate_en_de": {
             "status": "failed",
-            "latency_ms": 326.4,
+            "latency_ms": 237.94,
             "result": "Hello world",
             "error": "Untranslated echo output: 'Hello world'"
           },
           "detect_language": {
             "status": "passed",
-            "latency_ms": 478.85,
+            "latency_ms": 421.3,
             "result": "en",
             "error": null
           }
@@ -32803,22 +33319,22 @@
             "call_syntax": "translator = google_translator(); res = await translator.translate('Hello world', dest='de')",
             "notes": "Modern asynchronous implementation (google_translator)",
             "translate_status": "failed",
-            "translate_latency_ms": 326.4,
+            "translate_latency_ms": 237.94,
             "translate_result": "Hello world",
             "detect_status": "passed",
-            "detect_latency_ms": 478.85,
+            "detect_latency_ms": 421.3,
             "detect_result": "en",
             "error": "Untranslated echo output: 'Hello world'"
           }
         }
       },
       "reliability": {
-        "percentage": 70.5,
-        "total_runs": 61,
+        "percentage": 69.4,
+        "total_runs": 62,
         "passed_runs": 43,
-        "failed_runs": 18,
+        "failed_runs": 19,
         "trend": "stable",
-        "avg_latency_ms": 319.0
+        "avg_latency_ms": 317.7
       },
       "history": [
         {
@@ -34737,6 +35253,37 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "0.11",
+          "api_type": "async",
+          "latency_ms": 237.94,
+          "error_summary": "Untranslated echo output: 'Hello world'",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 0.11"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported flask_googletrans (version: unknown)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 237.94,
+              "result": "Hello world",
+              "error": "Untranslated echo output: 'Hello world'"
+            },
+            "detect_language": {
+              "status": "passed",
+              "latency_ms": 421.3,
+              "result": "en",
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -34755,17 +35302,17 @@
       "latest_release_date": "2019-11-15T09:43:44.383967Z",
       "downloads": {
         "lifetime": 30000,
-        "year_2026": 160,
-        "year_2026_with_mirrors": 551,
-        "last_month": 22,
-        "last_week": 6,
+        "year_2026": 141,
+        "year_2026_with_mirrors": 533,
+        "last_month": 21,
+        "last_week": 5,
         "last_day": 0
       },
       "test_result": {
         "status": "failed",
         "api_type": "sync",
         "module_name": "translator",
-        "elapsed_sec": 8.36,
+        "elapsed_sec": 5.14,
         "error_summary": "AttributeError: 'coroutine' object has no attribute 'text'",
         "tests": {
           "packaging": {
@@ -34778,13 +35325,13 @@
           },
           "translate_en_de": {
             "status": "failed",
-            "latency_ms": 0.08,
+            "latency_ms": 0.05,
             "result": null,
             "error": "AttributeError: 'coroutine' object has no attribute 'text'"
           },
           "detect_language": {
             "status": "skipped",
-            "latency_ms": 0.01,
+            "latency_ms": 0.0,
             "result": null,
             "error": null,
             "details": "detect() API not provided by this implementation"
@@ -34798,10 +35345,10 @@
             "call_syntax": "translator = GoogleTranslator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (GoogleTranslator)",
             "translate_status": "failed",
-            "translate_latency_ms": 0.08,
+            "translate_latency_ms": 0.05,
             "translate_result": null,
             "detect_status": "skipped",
-            "detect_latency_ms": 0.01,
+            "detect_latency_ms": 0.0,
             "detect_result": null,
             "error": "AttributeError: 'coroutine' object has no attribute 'text'",
             "detect_details": "detect() API not provided by this implementation"
@@ -34810,9 +35357,9 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 49,
+        "total_runs": 50,
         "passed_runs": 0,
-        "failed_runs": 49,
+        "failed_runs": 50,
         "trend": "stable",
         "avg_latency_ms": 0.1
       },
@@ -36384,6 +36931,38 @@
               "details": "detect() API not provided by this implementation"
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "1.0",
+          "api_type": "sync",
+          "latency_ms": 0.05,
+          "error_summary": "AttributeError: 'coroutine' object has no attribute 'text'",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 1.0"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported translator (version: unknown)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 0.05,
+              "result": null,
+              "error": "AttributeError: 'coroutine' object has no attribute 'text'"
+            },
+            "detect_language": {
+              "status": "skipped",
+              "latency_ms": 0.0,
+              "result": null,
+              "error": null,
+              "details": "detect() API not provided by this implementation"
+            }
+          }
         }
       ]
     },
@@ -36402,17 +36981,17 @@
       "latest_release_date": "2021-06-15T08:53:29.302707Z",
       "downloads": {
         "lifetime": 26000,
-        "year_2026": 442,
-        "year_2026_with_mirrors": 1455,
+        "year_2026": 370,
+        "year_2026_with_mirrors": 1377,
         "last_month": 46,
-        "last_week": 13,
-        "last_day": 0
+        "last_week": 12,
+        "last_day": 4
       },
       "test_result": {
         "status": "failed",
         "api_type": "sync",
         "module_name": "paraphrase_googletranslate",
-        "elapsed_sec": 7.71,
+        "elapsed_sec": 5.0,
         "error_summary": "Invalid translation result: None",
         "tests": {
           "packaging": {
@@ -36425,7 +37004,7 @@
           },
           "translate_en_de": {
             "status": "failed",
-            "latency_ms": 94.17,
+            "latency_ms": 72.4,
             "result": "None",
             "error": "Invalid translation result: None"
           },
@@ -36445,7 +37024,7 @@
             "call_syntax": "translator = Paraphraser(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (Paraphraser)",
             "translate_status": "failed",
-            "translate_latency_ms": 94.17,
+            "translate_latency_ms": 72.4,
             "translate_result": "None",
             "detect_status": "skipped",
             "detect_latency_ms": 0.01,
@@ -36457,11 +37036,11 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 50,
+        "total_runs": 51,
         "passed_runs": 0,
-        "failed_runs": 50,
+        "failed_runs": 51,
         "trend": "stable",
-        "avg_latency_ms": 184.2
+        "avg_latency_ms": 182.0
       },
       "history": [
         {
@@ -38063,6 +38642,38 @@
               "details": "detect() API not provided by this implementation"
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "0.0.7",
+          "api_type": "sync",
+          "latency_ms": 72.4,
+          "error_summary": "Invalid translation result: None",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 0.0.7"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported paraphrase_googletranslate (version: unknown)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 72.4,
+              "result": "None",
+              "error": "Invalid translation result: None"
+            },
+            "detect_language": {
+              "status": "skipped",
+              "latency_ms": 0.01,
+              "result": null,
+              "error": null,
+              "details": "detect() API not provided by this implementation"
+            }
+          }
         }
       ]
     },
@@ -38081,17 +38692,17 @@
       "latest_release_date": "2023-04-28T08:41:08.501629Z",
       "downloads": {
         "lifetime": 22000,
-        "year_2026": 648,
-        "year_2026_with_mirrors": 1630,
-        "last_month": 98,
-        "last_week": 26,
-        "last_day": 2
+        "year_2026": 615,
+        "year_2026_with_mirrors": 1588,
+        "last_month": 100,
+        "last_week": 23,
+        "last_day": 4
       },
       "test_result": {
         "status": "failed",
         "api_type": "sync",
         "module_name": "googletranslatepy",
-        "elapsed_sec": 9.52,
+        "elapsed_sec": 6.3,
         "error_summary": "Invalid translation result: False",
         "tests": {
           "packaging": {
@@ -38104,7 +38715,7 @@
           },
           "translate_en_de": {
             "status": "failed",
-            "latency_ms": 487.89,
+            "latency_ms": 422.8,
             "result": "False",
             "error": "Invalid translation result: False"
           },
@@ -38124,7 +38735,7 @@
             "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (Translator)",
             "translate_status": "failed",
-            "translate_latency_ms": 487.89,
+            "translate_latency_ms": 422.8,
             "translate_result": "False",
             "detect_status": "skipped",
             "detect_latency_ms": 0.01,
@@ -38136,11 +38747,11 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 62,
+        "total_runs": 63,
         "passed_runs": 0,
-        "failed_runs": 62,
+        "failed_runs": 63,
         "trend": "stable",
-        "avg_latency_ms": 506.5
+        "avg_latency_ms": 505.2
       },
       "history": [
         {
@@ -40126,6 +40737,38 @@
               "details": "detect() API not provided by this implementation"
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "1.0.3",
+          "api_type": "sync",
+          "latency_ms": 422.8,
+          "error_summary": "Invalid translation result: False",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 1.0.3"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletranslatepy (version: 1.0.3)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 422.8,
+              "result": "False",
+              "error": "Invalid translation result: False"
+            },
+            "detect_language": {
+              "status": "skipped",
+              "latency_ms": 0.01,
+              "result": null,
+              "error": null,
+              "details": "detect() API not provided by this implementation"
+            }
+          }
         }
       ]
     },
@@ -40144,17 +40787,17 @@
       "latest_release_date": "2018-12-05T05:19:23.764153Z",
       "downloads": {
         "lifetime": 21000,
-        "year_2026": 217,
-        "year_2026_with_mirrors": 426,
+        "year_2026": 210,
+        "year_2026_with_mirrors": 415,
         "last_month": 27,
         "last_week": 6,
-        "last_day": 0
+        "last_day": 2
       },
       "test_result": {
         "status": "failed",
         "api_type": "sync",
         "module_name": "googletrans",
-        "elapsed_sec": 8.05,
+        "elapsed_sec": 5.23,
         "error_summary": "AttributeError: 'NoneType' object has no attribute 'group'",
         "tests": {
           "packaging": {
@@ -40167,13 +40810,13 @@
           },
           "translate_en_de": {
             "status": "failed",
-            "latency_ms": 235.11,
+            "latency_ms": 258.14,
             "result": null,
             "error": "AttributeError: 'NoneType' object has no attribute 'group'"
           },
           "detect_language": {
             "status": "failed",
-            "latency_ms": 279.91,
+            "latency_ms": 180.26,
             "result": null,
             "error": "AttributeError: 'NoneType' object has no attribute 'group'"
           }
@@ -40186,10 +40829,10 @@
             "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (Translator)",
             "translate_status": "failed",
-            "translate_latency_ms": 235.11,
+            "translate_latency_ms": 258.14,
             "translate_result": null,
             "detect_status": "failed",
-            "detect_latency_ms": 279.91,
+            "detect_latency_ms": 180.26,
             "detect_result": null,
             "error": "AttributeError: 'NoneType' object has no attribute 'group'",
             "detect_error": "AttributeError: 'NoneType' object has no attribute 'group'"
@@ -40198,11 +40841,11 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 61,
+        "total_runs": 62,
         "passed_runs": 0,
-        "failed_runs": 61,
+        "failed_runs": 62,
         "trend": "stable",
-        "avg_latency_ms": 275.0
+        "avg_latency_ms": 274.7
       },
       "history": [
         {
@@ -42095,6 +42738,37 @@
               "error": "AttributeError: 'NoneType' object has no attribute 'group'"
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "2.3.0",
+          "api_type": "sync",
+          "latency_ms": 258.14,
+          "error_summary": "AttributeError: 'NoneType' object has no attribute 'group'",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 2.3.0"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletrans (version: 2.3.0)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 258.14,
+              "result": null,
+              "error": "AttributeError: 'NoneType' object has no attribute 'group'"
+            },
+            "detect_language": {
+              "status": "failed",
+              "latency_ms": 180.26,
+              "result": null,
+              "error": "AttributeError: 'NoneType' object has no attribute 'group'"
+            }
+          }
         }
       ]
     },
@@ -42113,17 +42787,17 @@
       "latest_release_date": "2018-11-17T09:40:39.333218Z",
       "downloads": {
         "lifetime": 19000,
-        "year_2026": 161,
-        "year_2026_with_mirrors": 658,
-        "last_month": 31,
-        "last_week": 12,
-        "last_day": 0
+        "year_2026": 145,
+        "year_2026_with_mirrors": 641,
+        "last_month": 32,
+        "last_week": 10,
+        "last_day": 1
       },
       "test_result": {
         "status": "failed",
         "api_type": "unknown",
         "module_name": "GoogleTransAPI",
-        "elapsed_sec": 7.5,
+        "elapsed_sec": 4.78,
         "error_summary": "Neither Translator class nor translate() function found",
         "tests": {
           "packaging": {
@@ -42151,9 +42825,9 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 61,
+        "total_runs": 62,
         "passed_runs": 0,
-        "failed_runs": 61,
+        "failed_runs": 62,
         "trend": "stable",
         "avg_latency_ms": null
       },
@@ -44048,6 +44722,37 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "1.0.0",
+          "api_type": "unknown",
+          "latency_ms": null,
+          "error_summary": "Neither Translator class nor translate() function found",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 1.0.0"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported GoogleTransAPI (version: unknown)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": null,
+              "result": null,
+              "error": "No translator interface found"
+            },
+            "detect_language": {
+              "status": "pending",
+              "latency_ms": null,
+              "result": null,
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -44066,17 +44771,17 @@
       "latest_release_date": "2023-03-30T19:55:03.679535Z",
       "downloads": {
         "lifetime": 16000,
-        "year_2026": 315,
-        "year_2026_with_mirrors": 1215,
-        "last_month": 42,
-        "last_week": 13,
-        "last_day": 1
+        "year_2026": 261,
+        "year_2026_with_mirrors": 1156,
+        "last_month": 40,
+        "last_week": 5,
+        "last_day": 0
       },
       "test_result": {
         "status": "failed",
         "api_type": "function",
         "module_name": "unlimited_machine_translator",
-        "elapsed_sec": 20.67,
+        "elapsed_sec": 13.36,
         "error_summary": "TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function",
         "tests": {
           "packaging": {
@@ -44089,7 +44794,7 @@
           },
           "translate_en_de": {
             "status": "failed",
-            "latency_ms": 479.06,
+            "latency_ms": 479.94,
             "result": null,
             "error": "TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function"
           },
@@ -44109,7 +44814,7 @@
             "call_syntax": "res = machine_translator_doc('Hello world', dest='de')",
             "notes": "Direct function machine_translator_doc",
             "translate_status": "failed",
-            "translate_latency_ms": 479.06,
+            "translate_latency_ms": 479.94,
             "translate_result": null,
             "detect_status": "skipped",
             "detect_latency_ms": 0.01,
@@ -44121,11 +44826,11 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 46,
+        "total_runs": 47,
         "passed_runs": 0,
-        "failed_runs": 46,
+        "failed_runs": 47,
         "trend": "stable",
-        "avg_latency_ms": 668.8
+        "avg_latency_ms": 664.7
       },
       "history": [
         {
@@ -45599,6 +46304,38 @@
               "details": "detect() API not provided by this implementation"
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "1.1.8",
+          "api_type": "function",
+          "latency_ms": 479.94,
+          "error_summary": "TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 1.1.8"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported unlimited_machine_translator (version: unknown)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 479.94,
+              "result": null,
+              "error": "TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function"
+            },
+            "detect_language": {
+              "status": "skipped",
+              "latency_ms": 0.01,
+              "result": null,
+              "error": null,
+              "details": "detect() API not provided by this implementation"
+            }
+          }
         }
       ]
     },
@@ -45617,17 +46354,17 @@
       "latest_release_date": "2024-10-24T18:12:33.324166Z",
       "downloads": {
         "lifetime": 15000,
-        "year_2026": 747,
-        "year_2026_with_mirrors": 1119,
-        "last_month": 25,
+        "year_2026": 722,
+        "year_2026_with_mirrors": 1093,
+        "last_month": 26,
         "last_week": 4,
-        "last_day": 0
+        "last_day": 1
       },
       "test_result": {
         "status": "failed",
         "api_type": "sync",
         "module_name": "googletrans",
-        "elapsed_sec": 8.76,
+        "elapsed_sec": 5.86,
         "error_summary": "Untranslated echo output: 'Hello world'",
         "tests": {
           "packaging": {
@@ -45640,13 +46377,13 @@
           },
           "translate_en_de": {
             "status": "failed",
-            "latency_ms": 507.91,
+            "latency_ms": 476.77,
             "result": "Hello world",
             "error": "Untranslated echo output: 'Hello world'"
           },
           "detect_language": {
             "status": "passed",
-            "latency_ms": 260.34,
+            "latency_ms": 304.08,
             "result": "en",
             "error": null
           }
@@ -45659,22 +46396,22 @@
             "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (Translator)",
             "translate_status": "failed",
-            "translate_latency_ms": 507.91,
+            "translate_latency_ms": 476.77,
             "translate_result": "Hello world",
             "detect_status": "passed",
-            "detect_latency_ms": 260.34,
+            "detect_latency_ms": 304.08,
             "detect_result": "en",
             "error": "Untranslated echo output: 'Hello world'"
           }
         }
       },
       "reliability": {
-        "percentage": 65.8,
-        "total_runs": 73,
+        "percentage": 64.9,
+        "total_runs": 74,
         "passed_runs": 48,
-        "failed_runs": 25,
+        "failed_runs": 26,
         "trend": "stable",
-        "avg_latency_ms": 438.9
+        "avg_latency_ms": 439.4
       },
       "history": [
         {
@@ -47965,6 +48702,37 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "1.1.1",
+          "api_type": "sync",
+          "latency_ms": 476.77,
+          "error_summary": "Untranslated echo output: 'Hello world'",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 1.1.1"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletrans (version: 1.1.1)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 476.77,
+              "result": "Hello world",
+              "error": "Untranslated echo output: 'Hello world'"
+            },
+            "detect_language": {
+              "status": "passed",
+              "latency_ms": 304.08,
+              "result": "en",
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -47983,17 +48751,17 @@
       "latest_release_date": "2020-12-11T04:57:59.416660Z",
       "downloads": {
         "lifetime": 15000,
-        "year_2026": 3209,
-        "year_2026_with_mirrors": 3683,
-        "last_month": 338,
-        "last_week": 8,
-        "last_day": 0
+        "year_2026": 3184,
+        "year_2026_with_mirrors": 3654,
+        "last_month": 332,
+        "last_week": 5,
+        "last_day": 1
       },
       "test_result": {
         "status": "failed",
         "api_type": "sync",
         "module_name": "simple_googletrans",
-        "elapsed_sec": 8.84,
+        "elapsed_sec": 5.81,
         "error_summary": "Init error: Translator.__init__() got an unexpected keyword argument 'proxies'",
         "tests": {
           "packaging": {
@@ -48036,9 +48804,9 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 61,
+        "total_runs": 62,
         "passed_runs": 0,
-        "failed_runs": 61,
+        "failed_runs": 62,
         "trend": "stable",
         "avg_latency_ms": null
       },
@@ -49933,6 +50701,37 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "1.0.2",
+          "api_type": "sync",
+          "latency_ms": null,
+          "error_summary": "Init error: Translator.__init__() got an unexpected keyword argument 'proxies'",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 1.0.2"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported simple_googletrans (version: 1.0.2)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": null,
+              "result": null,
+              "error": "Init error: Translator.__init__() got an unexpected keyword argument 'proxies'"
+            },
+            "detect_language": {
+              "status": "pending",
+              "latency_ms": null,
+              "result": null,
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -49951,17 +50750,17 @@
       "latest_release_date": "2024-11-21T08:06:28.568669Z",
       "downloads": {
         "lifetime": 12000,
-        "year_2026": 3355,
-        "year_2026_with_mirrors": 4323,
-        "last_month": 397,
-        "last_week": 10,
-        "last_day": 2
+        "year_2026": 3328,
+        "year_2026_with_mirrors": 4295,
+        "last_month": 389,
+        "last_week": 9,
+        "last_day": 1
       },
       "test_result": {
         "status": "failed",
         "api_type": "unknown",
         "module_name": null,
-        "elapsed_sec": 7.41,
+        "elapsed_sec": 4.73,
         "error_summary": "Failed to import candidate modules: googletrans_di: No module named 'httpcore' | googletrans: No module named 'googletrans'",
         "tests": {
           "packaging": {
@@ -49989,9 +50788,9 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 73,
+        "total_runs": 74,
         "passed_runs": 0,
-        "failed_runs": 73,
+        "failed_runs": 74,
         "trend": "stable",
         "avg_latency_ms": null
       },
@@ -52258,6 +53057,37 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "4.0.2",
+          "api_type": "unknown",
+          "latency_ms": null,
+          "error_summary": "Failed to import candidate modules: googletrans_di: No module named 'httpcore' | googletrans: No module named 'googletrans'",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 4.0.2"
+            },
+            "import": {
+              "status": "failed",
+              "details": "googletrans_di: No module named 'httpcore' | googletrans: No module named 'googletrans'"
+            },
+            "translate_en_de": {
+              "status": "pending",
+              "latency_ms": null,
+              "result": null,
+              "error": null
+            },
+            "detect_language": {
+              "status": "pending",
+              "latency_ms": null,
+              "result": null,
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -52276,17 +53106,17 @@
       "latest_release_date": "2023-02-15T07:30:50.094989Z",
       "downloads": {
         "lifetime": 11000,
-        "year_2026": 876,
-        "year_2026_with_mirrors": 1220,
-        "last_month": 172,
-        "last_week": 46,
-        "last_day": 8
+        "year_2026": 865,
+        "year_2026_with_mirrors": 1208,
+        "last_month": 171,
+        "last_week": 38,
+        "last_day": 2
       },
       "test_result": {
         "status": "failed",
         "api_type": "function",
         "module_name": "googletrans",
-        "elapsed_sec": 7.89,
+        "elapsed_sec": 5.03,
         "error_summary": "HTTPError: HTTP Error 429: Too Many Requests",
         "tests": {
           "packaging": {
@@ -52299,13 +53129,13 @@
           },
           "translate_en_de": {
             "status": "failed",
-            "latency_ms": 482.36,
+            "latency_ms": 257.82,
             "result": null,
             "error": "HTTPError: HTTP Error 429: Too Many Requests"
           },
           "detect_language": {
             "status": "skipped",
-            "latency_ms": 0.01,
+            "latency_ms": 0.0,
             "result": null,
             "error": null,
             "details": "detect() API not provided by this implementation"
@@ -52319,10 +53149,10 @@
             "call_syntax": "res = translate('Hello world', dest='de')",
             "notes": "Direct function translate",
             "translate_status": "failed",
-            "translate_latency_ms": 482.36,
+            "translate_latency_ms": 257.82,
             "translate_result": null,
             "detect_status": "skipped",
-            "detect_latency_ms": 0.01,
+            "detect_latency_ms": 0.0,
             "detect_result": null,
             "error": "HTTPError: HTTP Error 429: Too Many Requests",
             "detect_details": "detect() API not provided by this implementation"
@@ -52331,11 +53161,11 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 73,
+        "total_runs": 74,
         "passed_runs": 0,
-        "failed_runs": 73,
+        "failed_runs": 74,
         "trend": "stable",
-        "avg_latency_ms": 470.3
+        "avg_latency_ms": 467.4
       },
       "history": [
         {
@@ -54673,6 +55503,38 @@
               "details": "detect() API not provided by this implementation"
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "0.2.0",
+          "api_type": "function",
+          "latency_ms": 257.82,
+          "error_summary": "HTTPError: HTTP Error 429: Too Many Requests",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 0.2.0"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletrans (version: 0.2.0)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 257.82,
+              "result": null,
+              "error": "HTTPError: HTTP Error 429: Too Many Requests"
+            },
+            "detect_language": {
+              "status": "skipped",
+              "latency_ms": 0.0,
+              "result": null,
+              "error": null,
+              "details": "detect() API not provided by this implementation"
+            }
+          }
         }
       ]
     },
@@ -54701,7 +55563,7 @@
         "status": "failed",
         "api_type": "async, sync",
         "module_name": "google.translator",
-        "elapsed_sec": 8.52,
+        "elapsed_sec": 5.57,
         "error_summary": "IndexError: list index out of range",
         "tests": {
           "packaging": {
@@ -54714,7 +55576,7 @@
           },
           "translate_en_de": {
             "status": "failed",
-            "latency_ms": 345.37,
+            "latency_ms": 232.79,
             "result": null,
             "error": "IndexError: list index out of range"
           },
@@ -54734,7 +55596,7 @@
             "call_syntax": "translator = GoogleTranslator(); res = await translator.translate('Hello world', dest='de')",
             "notes": "Modern asynchronous implementation (GoogleTranslator)",
             "translate_status": "failed",
-            "translate_latency_ms": 345.37,
+            "translate_latency_ms": 232.79,
             "translate_result": null,
             "detect_status": "skipped",
             "detect_latency_ms": 0.01,
@@ -54749,7 +55611,7 @@
             "call_syntax": "translator = GoogleTranslator(); res = translator.translate_sync('Hello world', dest='de')",
             "notes": "Synchronous translate_sync method on GoogleTranslator",
             "translate_status": "failed",
-            "translate_latency_ms": 473.99,
+            "translate_latency_ms": 451.86,
             "translate_result": null,
             "detect_status": "skipped",
             "detect_latency_ms": 0.01,
@@ -54761,11 +55623,11 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 49,
+        "total_runs": 50,
         "passed_runs": 0,
-        "failed_runs": 49,
+        "failed_runs": 50,
         "trend": "stable",
-        "avg_latency_ms": 462.8
+        "avg_latency_ms": 456.9
       },
       "history": [
         {
@@ -56324,6 +57186,38 @@
               "details": "detect() API not provided by this implementation"
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "1.2",
+          "api_type": "async, sync",
+          "latency_ms": 232.79,
+          "error_summary": "IndexError: list index out of range",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 1.2"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported google.translator (version: unknown)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 232.79,
+              "result": null,
+              "error": "IndexError: list index out of range"
+            },
+            "detect_language": {
+              "status": "skipped",
+              "latency_ms": 0.01,
+              "result": null,
+              "error": null,
+              "details": "detect() API not provided by this implementation"
+            }
+          }
         }
       ]
     },
@@ -56342,17 +57236,17 @@
       "latest_release_date": "2020-05-13T11:34:54.862578Z",
       "downloads": {
         "lifetime": 7000,
-        "year_2026": 156,
-        "year_2026_with_mirrors": 471,
-        "last_month": 26,
-        "last_week": 5,
-        "last_day": 0
+        "year_2026": 146,
+        "year_2026_with_mirrors": 460,
+        "last_month": 29,
+        "last_week": 8,
+        "last_day": 4
       },
       "test_result": {
         "status": "failed",
         "api_type": "sync",
         "module_name": "googletrans",
-        "elapsed_sec": 8.66,
+        "elapsed_sec": 6.12,
         "error_summary": "AttributeError: 'NoneType' object has no attribute 'group'",
         "tests": {
           "packaging": {
@@ -56365,13 +57259,13 @@
           },
           "translate_en_de": {
             "status": "failed",
-            "latency_ms": 254.42,
+            "latency_ms": 306.26,
             "result": null,
             "error": "AttributeError: 'NoneType' object has no attribute 'group'"
           },
           "detect_language": {
             "status": "failed",
-            "latency_ms": 177.89,
+            "latency_ms": 243.28,
             "result": null,
             "error": "AttributeError: 'NoneType' object has no attribute 'group'"
           }
@@ -56384,10 +57278,10 @@
             "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (Translator)",
             "translate_status": "failed",
-            "translate_latency_ms": 254.42,
+            "translate_latency_ms": 306.26,
             "translate_result": null,
             "detect_status": "failed",
-            "detect_latency_ms": 177.89,
+            "detect_latency_ms": 243.28,
             "detect_result": null,
             "error": "AttributeError: 'NoneType' object has no attribute 'group'",
             "detect_error": "AttributeError: 'NoneType' object has no attribute 'group'"
@@ -56396,11 +57290,11 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 61,
+        "total_runs": 62,
         "passed_runs": 0,
-        "failed_runs": 61,
+        "failed_runs": 62,
         "trend": "stable",
-        "avg_latency_ms": 278.7
+        "avg_latency_ms": 279.1
       },
       "history": [
         {
@@ -58293,6 +59187,37 @@
               "error": "AttributeError: 'NoneType' object has no attribute 'group'"
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "2.4.1",
+          "api_type": "sync",
+          "latency_ms": 306.26,
+          "error_summary": "AttributeError: 'NoneType' object has no attribute 'group'",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 2.4.1"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletrans (version: 2.4.1)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 306.26,
+              "result": null,
+              "error": "AttributeError: 'NoneType' object has no attribute 'group'"
+            },
+            "detect_language": {
+              "status": "failed",
+              "latency_ms": 243.28,
+              "result": null,
+              "error": "AttributeError: 'NoneType' object has no attribute 'group'"
+            }
+          }
         }
       ]
     },
@@ -58311,17 +59236,17 @@
       "latest_release_date": "2022-03-17T11:02:26.803964Z",
       "downloads": {
         "lifetime": 6000,
-        "year_2026": 181,
-        "year_2026_with_mirrors": 457,
-        "last_month": 30,
-        "last_week": 9,
-        "last_day": 0
+        "year_2026": 171,
+        "year_2026_with_mirrors": 446,
+        "last_month": 28,
+        "last_week": 8,
+        "last_day": 1
       },
       "test_result": {
         "status": "failed",
         "api_type": "async, sync",
         "module_name": "src",
-        "elapsed_sec": 8.63,
+        "elapsed_sec": 5.61,
         "error_summary": "IndexError: list index out of range",
         "tests": {
           "packaging": {
@@ -58334,7 +59259,7 @@
           },
           "translate_en_de": {
             "status": "failed",
-            "latency_ms": 486.33,
+            "latency_ms": 356.07,
             "result": null,
             "error": "IndexError: list index out of range"
           },
@@ -58354,7 +59279,7 @@
             "call_syntax": "translator = GoogleTranslator(); res = await translator.translate('Hello world', dest='de')",
             "notes": "Modern asynchronous implementation (GoogleTranslator)",
             "translate_status": "failed",
-            "translate_latency_ms": 486.33,
+            "translate_latency_ms": 356.07,
             "translate_result": null,
             "detect_status": "skipped",
             "detect_latency_ms": 0.01,
@@ -58369,7 +59294,7 @@
             "call_syntax": "translator = GoogleTranslator(); res = translator.translate_sync('Hello world', dest='de')",
             "notes": "Synchronous translate_sync method on GoogleTranslator",
             "translate_status": "failed",
-            "translate_latency_ms": 555.12,
+            "translate_latency_ms": 354.89,
             "translate_result": null,
             "detect_status": "skipped",
             "detect_latency_ms": 0.01,
@@ -58381,11 +59306,11 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 61,
+        "total_runs": 62,
         "passed_runs": 0,
-        "failed_runs": 61,
+        "failed_runs": 62,
         "trend": "stable",
-        "avg_latency_ms": 470.0
+        "avg_latency_ms": 467.2
       },
       "history": [
         {
@@ -60317,6 +61242,38 @@
               "details": "detect() API not provided by this implementation"
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "1.0",
+          "api_type": "async, sync",
+          "latency_ms": 356.07,
+          "error_summary": "IndexError: list index out of range",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 1.0"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported src (version: unknown)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 356.07,
+              "result": null,
+              "error": "IndexError: list index out of range"
+            },
+            "detect_language": {
+              "status": "skipped",
+              "latency_ms": 0.01,
+              "result": null,
+              "error": null,
+              "details": "detect() API not provided by this implementation"
+            }
+          }
         }
       ]
     },
@@ -60335,8 +61292,8 @@
       "latest_release_date": "2023-08-08T18:41:52.624361Z",
       "downloads": {
         "lifetime": 5000,
-        "year_2026": 89,
-        "year_2026_with_mirrors": 407,
+        "year_2026": 67,
+        "year_2026_with_mirrors": 380,
         "last_month": 12,
         "last_week": 1,
         "last_day": 0
@@ -60345,7 +61302,7 @@
         "status": "failed",
         "api_type": "sync",
         "module_name": "googletrans",
-        "elapsed_sec": 18.79,
+        "elapsed_sec": 12.42,
         "error_summary": "Untranslated echo output: 'Hello world'",
         "tests": {
           "packaging": {
@@ -60358,13 +61315,13 @@
           },
           "translate_en_de": {
             "status": "failed",
-            "latency_ms": 456.88,
+            "latency_ms": 481.1,
             "result": "Hello world",
             "error": "Untranslated echo output: 'Hello world'"
           },
           "detect_language": {
             "status": "passed",
-            "latency_ms": 344.26,
+            "latency_ms": 506.59,
             "result": "en",
             "error": null
           }
@@ -60377,10 +61334,10 @@
             "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (Translator)",
             "translate_status": "failed",
-            "translate_latency_ms": 456.88,
+            "translate_latency_ms": 481.1,
             "translate_result": "Hello world",
             "detect_status": "passed",
-            "detect_latency_ms": 344.26,
+            "detect_latency_ms": 506.59,
             "detect_result": "en",
             "error": "Untranslated echo output: 'Hello world'"
           }
@@ -60388,11 +61345,11 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 61,
+        "total_runs": 62,
         "passed_runs": 0,
-        "failed_runs": 61,
+        "failed_runs": 62,
         "trend": "stable",
-        "avg_latency_ms": 446.4
+        "avg_latency_ms": 447.0
       },
       "history": [
         {
@@ -62285,6 +63242,37 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "3.5.0",
+          "api_type": "sync",
+          "latency_ms": 481.1,
+          "error_summary": "Untranslated echo output: 'Hello world'",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 3.5.0"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletrans (version: 3.1.0-alpha)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 481.1,
+              "result": "Hello world",
+              "error": "Untranslated echo output: 'Hello world'"
+            },
+            "detect_language": {
+              "status": "passed",
+              "latency_ms": 506.59,
+              "result": "en",
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -62303,17 +63291,17 @@
       "latest_release_date": "2024-06-28T14:56:29.573971Z",
       "downloads": {
         "lifetime": 2000,
-        "year_2026": 131,
-        "year_2026_with_mirrors": 365,
-        "last_month": 24,
-        "last_week": 4,
-        "last_day": 0
+        "year_2026": 124,
+        "year_2026_with_mirrors": 357,
+        "last_month": 25,
+        "last_week": 3,
+        "last_day": 1
       },
       "test_result": {
         "status": "failed",
         "api_type": "sync",
         "module_name": "googletrans_wheel",
-        "elapsed_sec": 8.74,
+        "elapsed_sec": 5.75,
         "error_summary": "AttributeError: 'NoneType' object has no attribute 'group'",
         "tests": {
           "packaging": {
@@ -62326,13 +63314,13 @@
           },
           "translate_en_de": {
             "status": "failed",
-            "latency_ms": 227.11,
+            "latency_ms": 224.5,
             "result": null,
             "error": "AttributeError: 'NoneType' object has no attribute 'group'"
           },
           "detect_language": {
             "status": "failed",
-            "latency_ms": 223.19,
+            "latency_ms": 184.54,
             "result": null,
             "error": "AttributeError: 'NoneType' object has no attribute 'group'"
           }
@@ -62345,10 +63333,10 @@
             "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
             "notes": "Synchronous implementation (Translator)",
             "translate_status": "failed",
-            "translate_latency_ms": 227.11,
+            "translate_latency_ms": 224.5,
             "translate_result": null,
             "detect_status": "failed",
-            "detect_latency_ms": 223.19,
+            "detect_latency_ms": 184.54,
             "detect_result": null,
             "error": "AttributeError: 'NoneType' object has no attribute 'group'",
             "detect_error": "AttributeError: 'NoneType' object has no attribute 'group'"
@@ -62357,11 +63345,11 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 73,
+        "total_runs": 74,
         "passed_runs": 0,
-        "failed_runs": 73,
+        "failed_runs": 74,
         "trend": "stable",
-        "avg_latency_ms": 284.7
+        "avg_latency_ms": 283.9
       },
       "history": [
         {
@@ -64626,6 +65614,37 @@
               "error": "AttributeError: 'NoneType' object has no attribute 'group'"
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "failed",
+          "version": "3.0.0",
+          "api_type": "sync",
+          "latency_ms": 224.5,
+          "error_summary": "AttributeError: 'NoneType' object has no attribute 'group'",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 3.0.0"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported googletrans_wheel (version: 3.0.0)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 224.5,
+              "result": null,
+              "error": "AttributeError: 'NoneType' object has no attribute 'group'"
+            },
+            "detect_language": {
+              "status": "failed",
+              "latency_ms": 184.54,
+              "result": null,
+              "error": "AttributeError: 'NoneType' object has no attribute 'group'"
+            }
+          }
         }
       ]
     },
@@ -64644,8 +65663,8 @@
       "latest_release_date": null,
       "downloads": {
         "lifetime": 177000,
-        "year_2026": 9201,
-        "year_2026_with_mirrors": 9271,
+        "year_2026": 9137,
+        "year_2026_with_mirrors": 9203,
         "last_month": 8,
         "last_week": 4,
         "last_day": 0
@@ -64682,9 +65701,9 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 61,
+        "total_runs": 62,
         "passed_runs": 0,
-        "failed_runs": 61,
+        "failed_runs": 62,
         "trend": "stable",
         "avg_latency_ms": null
       },
@@ -66579,6 +67598,37 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "defunct",
+          "version": null,
+          "api_type": "unknown",
+          "latency_ms": null,
+          "error_summary": "Package deleted or yanked from PyPI index (HTTP 404 / no distribution available).",
+          "tests": {
+            "packaging": {
+              "status": "failed",
+              "details": "ERROR: Could not find a version that satisfies the requirement googletranslate (from versions: none)\nERROR: No matching distribution found for googletranslate\n"
+            },
+            "import": {
+              "status": "skipped",
+              "details": null
+            },
+            "translate_en_de": {
+              "status": "skipped",
+              "latency_ms": null,
+              "result": null,
+              "error": null
+            },
+            "detect_language": {
+              "status": "skipped",
+              "latency_ms": null,
+              "result": null,
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -66597,10 +67647,10 @@
       "latest_release_date": "2020-02-06T08:29:31.145535Z",
       "downloads": {
         "lifetime": 105000,
-        "year_2026": 203,
-        "year_2026_with_mirrors": 1451,
+        "year_2026": 177,
+        "year_2026_with_mirrors": 1424,
         "last_month": 39,
-        "last_week": 11,
+        "last_week": 10,
         "last_day": 1
       },
       "test_result": {
@@ -66635,9 +67685,9 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 61,
+        "total_runs": 62,
         "passed_runs": 0,
-        "failed_runs": 61,
+        "failed_runs": 62,
         "trend": "stable",
         "avg_latency_ms": null
       },
@@ -68532,6 +69582,37 @@
               "error": null
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "defunct",
+          "version": null,
+          "api_type": "unknown",
+          "latency_ms": null,
+          "error_summary": "Unmaintained since 2020; broken setup-time dependency 'playsound' crashes on modern Python.",
+          "tests": {
+            "packaging": {
+              "status": "failed",
+              "details": " 1267, in getsourcelines\n          lines, lnum = findsource(object)\n                        ^^^^^^^^^^^^^^^^^^\n        File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/inspect.py\", line 1096, in findsource\n          raise OSError('could not get source code')\n      OSError: could not get source code\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\nERROR: Failed to build 'playsound' when getting requirements to build wheel\n"
+            },
+            "import": {
+              "status": "skipped",
+              "details": null
+            },
+            "translate_en_de": {
+              "status": "skipped",
+              "latency_ms": null,
+              "result": null,
+              "error": null
+            },
+            "detect_language": {
+              "status": "skipped",
+              "latency_ms": null,
+              "result": null,
+              "error": null
+            }
+          }
         }
       ]
     },
@@ -68550,11 +69631,11 @@
       "latest_release_date": "2021-06-07T05:18:36.397189Z",
       "downloads": {
         "lifetime": 61000,
-        "year_2026": 529,
-        "year_2026_with_mirrors": 1082,
-        "last_month": 55,
-        "last_week": 15,
-        "last_day": 5
+        "year_2026": 507,
+        "year_2026_with_mirrors": 1062,
+        "last_month": 58,
+        "last_week": 16,
+        "last_day": 4
       },
       "test_result": {
         "status": "defunct",
@@ -68620,9 +69701,9 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 33,
+        "total_runs": 34,
         "passed_runs": 0,
-        "failed_runs": 33,
+        "failed_runs": 34,
         "trend": "stable",
         "avg_latency_ms": 598.0
       },
@@ -69682,6 +70763,38 @@
               "details": "detect() API not provided by this implementation"
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "defunct",
+          "version": "1.0.0",
+          "api_type": "async, sync",
+          "latency_ms": 598.02,
+          "error_summary": "Defunct Google Apps Script macro endpoint (script.google.com/macros/s/AKfycb... discontinued).",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 1.0.0"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported google_translate_py (version: 1.0.0)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 598.02,
+              "result": null,
+              "error": "TranslateError: The API is not working properly."
+            },
+            "detect_language": {
+              "status": "skipped",
+              "latency_ms": 0.0,
+              "result": null,
+              "error": null,
+              "details": "detect() API not provided by this implementation"
+            }
+          }
         }
       ]
     },
@@ -69700,11 +70813,11 @@
       "latest_release_date": "2022-03-13T17:34:11.345633Z",
       "downloads": {
         "lifetime": 18000,
-        "year_2026": 880,
-        "year_2026_with_mirrors": 1242,
-        "last_month": 204,
-        "last_week": 30,
-        "last_day": 0
+        "year_2026": 849,
+        "year_2026_with_mirrors": 1217,
+        "last_month": 201,
+        "last_week": 29,
+        "last_day": 2
       },
       "test_result": {
         "status": "defunct",
@@ -69755,9 +70868,9 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 32,
+        "total_runs": 33,
         "passed_runs": 0,
-        "failed_runs": 32,
+        "failed_runs": 33,
         "trend": "stable",
         "avg_latency_ms": 572.3
       },
@@ -70785,6 +71898,38 @@
               "details": "detect() API not provided by this implementation"
             }
           }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
+          "status": "defunct",
+          "version": "1.0.3",
+          "api_type": "sync",
+          "latency_ms": 572.34,
+          "error_summary": "Defunct HTML scraping target (Google Translate removed div.result-container markup).",
+          "tests": {
+            "packaging": {
+              "status": "passed",
+              "details": "Installed version 1.0.3"
+            },
+            "import": {
+              "status": "passed",
+              "details": "Imported python_translator (version: unknown)"
+            },
+            "translate_en_de": {
+              "status": "failed",
+              "latency_ms": 572.34,
+              "result": "None",
+              "error": "Invalid translation result: None"
+            },
+            "detect_language": {
+              "status": "skipped",
+              "latency_ms": 0.0,
+              "result": null,
+              "error": null,
+              "details": "detect() API not provided by this implementation"
+            }
+          }
         }
       ]
     },
@@ -70803,11 +71948,11 @@
       "latest_release_date": "2022-07-14T16:50:18.714468Z",
       "downloads": {
         "lifetime": 2000,
-        "year_2026": 112,
-        "year_2026_with_mirrors": 326,
-        "last_month": 0,
-        "last_week": 0,
-        "last_day": 0
+        "year_2026": 104,
+        "year_2026_with_mirrors": 317,
+        "last_month": 19,
+        "last_week": 5,
+        "last_day": 1
       },
       "test_result": {
         "status": "defunct",
@@ -70841,9 +71986,9 @@
       },
       "reliability": {
         "percentage": 0.0,
-        "total_runs": 61,
+        "total_runs": 62,
         "passed_runs": 0,
-        "failed_runs": 61,
+        "failed_runs": 62,
         "trend": "stable",
         "avg_latency_ms": null
       },
@@ -72711,6 +73856,37 @@
         {
           "run_id": "run_2026-12-04T20-23-15_549156+00-00",
           "timestamp": "2026-12-04T20:23:15.549156+00:00",
+          "status": "defunct",
+          "version": null,
+          "api_type": "unknown",
+          "latency_ms": null,
+          "error_summary": "Unresolvable dependency on missing PyPI distribution 'google-tx'.",
+          "tests": {
+            "packaging": {
+              "status": "failed",
+              "details": "ERROR: Could not find a version that satisfies the requirement google-tx (from googletranslate-neon-plugin) (from versions: none)\nERROR: No matching distribution found for google-tx (from googletranslate-neon-plugin)\n"
+            },
+            "import": {
+              "status": "skipped",
+              "details": null
+            },
+            "translate_en_de": {
+              "status": "skipped",
+              "latency_ms": null,
+              "result": null,
+              "error": null
+            },
+            "detect_language": {
+              "status": "skipped",
+              "latency_ms": null,
+              "result": null,
+              "error": null
+            }
+          }
+        },
+        {
+          "run_id": "run_2026-12-05T20-21-30_821162+00-00",
+          "timestamp": "2026-12-05T20:21:30.821162+00:00",
           "status": "defunct",
           "version": null,
           "api_type": "unknown",
