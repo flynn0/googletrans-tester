@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:22:56.115176+00:00",
+  "generated_at": "2026-12-09T23:46:14.825737+00:00",
   "metadata": {
     "title": "Googletrans Implementations & Forks Live Matrix",
     "version": "v0.1.6",
@@ -18,9 +18,9 @@
     "defunct_count": 5,
     "active_packages": 32,
     "pass_rate": 29.7,
-    "total_downloads_lifetime": 105309983,
-    "total_downloads_2026": 16231172,
-    "total_downloads_last_month": 815660,
+    "total_downloads_lifetime": 105310000,
+    "total_downloads_2026": 16100188,
+    "total_downloads_last_month": 801047,
     "total_historical_runs": 84,
     "trend_summary": {
       "stable": 37,
@@ -802,11 +802,11 @@
       "latest_release_date": "2022-04-13T14:48:07.745362Z",
       "downloads": {
         "lifetime": 2000000,
-        "year_2026": 485133,
-        "year_2026_with_mirrors": 486179,
-        "last_month": 69490,
-        "last_week": 8797,
-        "last_day": 1038
+        "year_2026": 485229,
+        "year_2026_with_mirrors": 486304,
+        "last_month": 67685,
+        "last_week": 10686,
+        "last_day": 1478
       },
       "test_result": {
         "status": "passed",
@@ -3270,11 +3270,11 @@
       "latest_release_date": "2023-11-13T02:46:32.237218Z",
       "downloads": {
         "lifetime": 26000,
-        "year_2026": 1533,
-        "year_2026_with_mirrors": 2494,
-        "last_month": 238,
-        "last_week": 19,
-        "last_day": 3
+        "year_2026": 1552,
+        "year_2026_with_mirrors": 2497,
+        "last_month": 260,
+        "last_week": 41,
+        "last_day": 22
       },
       "test_result": {
         "status": "passed",
@@ -4546,11 +4546,11 @@
       "latest_release_date": "2023-12-04T04:43:56.370356Z",
       "downloads": {
         "lifetime": 24000,
-        "year_2026": 4054,
-        "year_2026_with_mirrors": 4408,
-        "last_month": 269,
-        "last_week": 117,
-        "last_day": 1
+        "year_2026": 3969,
+        "year_2026_with_mirrors": 4327,
+        "last_month": 291,
+        "last_week": 101,
+        "last_day": 19
       },
       "test_result": {
         "status": "passed",
@@ -7013,11 +7013,11 @@
       "latest_release_date": "2024-12-13T03:20:41.372234Z",
       "downloads": {
         "lifetime": 8000,
-        "year_2026": 0,
-        "year_2026_with_mirrors": 0,
-        "last_month": 74,
-        "last_week": 26,
-        "last_day": 3
+        "year_2026": 376,
+        "year_2026_with_mirrors": 1046,
+        "last_month": 75,
+        "last_week": 18,
+        "last_day": 1
       },
       "test_result": {
         "status": "passed",
@@ -8639,9 +8639,9 @@
       "latest_release_date": "2024-09-22T03:03:58.364887Z",
       "downloads": {
         "lifetime": 6000,
-        "year_2026": 149,
-        "year_2026_with_mirrors": 720,
-        "last_month": 30,
+        "year_2026": 143,
+        "year_2026_with_mirrors": 713,
+        "last_month": 26,
         "last_week": 8,
         "last_day": 1
       },
@@ -10740,11 +10740,11 @@
       "latest_release_date": "2024-06-19T11:46:56.381725Z",
       "downloads": {
         "lifetime": 4000,
-        "year_2026": 119,
-        "year_2026_with_mirrors": 547,
-        "last_month": 25,
+        "year_2026": 120,
+        "year_2026_with_mirrors": 549,
+        "last_month": 24,
         "last_week": 9,
-        "last_day": 1
+        "last_day": 2
       },
       "test_result": {
         "status": "passed",
@@ -13203,15 +13203,15 @@
       "pepy_url": "https://pepy.tech/projects/googletrans-curl",
       "pypistats_url": "https://pypistats.org/packages/googletrans-curl",
       "default_module": "googletrans",
-      "latest_release": "4.1.1",
-      "latest_release_date": "2026-11-03T08:21:23.343695Z",
+      "latest_release": "4.1.2",
+      "latest_release_date": "2026-12-08T17:14:13.077005Z",
       "downloads": {
         "lifetime": 3000,
-        "year_2026": 1856,
-        "year_2026_with_mirrors": 3117,
-        "last_month": 910,
-        "last_week": 215,
-        "last_day": 32
+        "year_2026": 1986,
+        "year_2026_with_mirrors": 3491,
+        "last_month": 978,
+        "last_week": 289,
+        "last_day": 103
       },
       "test_result": {
         "status": "passed",
@@ -15701,10 +15701,10 @@
       "latest_release_date": "2024-06-29T13:22:07.412679Z",
       "downloads": {
         "lifetime": 3000,
-        "year_2026": 109,
-        "year_2026_with_mirrors": 333,
-        "last_month": 19,
-        "last_week": 3,
+        "year_2026": 102,
+        "year_2026_with_mirrors": 328,
+        "last_month": 17,
+        "last_week": 2,
         "last_day": 0
       },
       "test_result": {
@@ -18174,10 +18174,10 @@
       "latest_release_date": "2024-06-29T14:10:52.101242Z",
       "downloads": {
         "lifetime": 2000,
-        "year_2026": 153,
-        "year_2026_with_mirrors": 393,
-        "last_month": 18,
-        "last_week": 3,
+        "year_2026": 148,
+        "year_2026_with_mirrors": 391,
+        "last_month": 15,
+        "last_week": 1,
         "last_day": 0
       },
       "test_result": {
@@ -20275,11 +20275,11 @@
       "latest_release_date": "2026-03-20T12:00:27.235161Z",
       "downloads": {
         "lifetime": 1000,
-        "year_2026": 121,
-        "year_2026_with_mirrors": 513,
+        "year_2026": 119,
+        "year_2026_with_mirrors": 507,
         "last_month": 12,
-        "last_week": 2,
-        "last_day": 1
+        "last_week": 4,
+        "last_day": 2
       },
       "test_result": {
         "status": "passed",
@@ -21937,12 +21937,12 @@
       "latest_release": "0.1.0",
       "latest_release_date": "2026-11-04T03:22:22.088626Z",
       "downloads": {
-        "lifetime": 983,
-        "year_2026": 607,
-        "year_2026_with_mirrors": 980,
-        "last_month": 471,
-        "last_week": 134,
-        "last_day": 17
+        "lifetime": 1000,
+        "year_2026": 650,
+        "year_2026_with_mirrors": 1031,
+        "last_month": 510,
+        "last_week": 116,
+        "last_day": 16
       },
       "test_result": {
         "status": "passed",
@@ -23246,11 +23246,11 @@
       "latest_release_date": "2025-01-01T14:12:00.321293Z",
       "downloads": {
         "lifetime": 101000000,
-        "year_2026": 15686543,
-        "year_2026_with_mirrors": 15698230,
-        "last_month": 736792,
-        "last_week": 113743,
-        "last_day": 9562
+        "year_2026": 15554657,
+        "year_2026_with_mirrors": 15566428,
+        "last_month": 723770,
+        "last_week": 106287,
+        "last_day": 14096
       },
       "test_result": {
         "status": "failed",
@@ -25705,11 +25705,11 @@
       "latest_release_date": "2019-11-24T14:48:48.981621Z",
       "downloads": {
         "lifetime": 1000000,
-        "year_2026": 17206,
-        "year_2026_with_mirrors": 17696,
-        "last_month": 2378,
-        "last_week": 557,
-        "last_day": 66
+        "year_2026": 17104,
+        "year_2026_with_mirrors": 17601,
+        "last_month": 2474,
+        "last_week": 590,
+        "last_day": 116
       },
       "test_result": {
         "status": "failed",
@@ -27767,11 +27767,11 @@
       "latest_release_date": "2018-10-07T08:43:22.335625Z",
       "downloads": {
         "lifetime": 317000,
-        "year_2026": 375,
-        "year_2026_with_mirrors": 577,
+        "year_2026": 363,
+        "year_2026_with_mirrors": 568,
         "last_month": 45,
         "last_week": 5,
-        "last_day": 1
+        "last_day": 2
       },
       "test_result": {
         "status": "failed",
@@ -29829,11 +29829,11 @@
       "latest_release_date": "2019-09-17T07:41:06.176543Z",
       "downloads": {
         "lifetime": 157000,
-        "year_2026": 140,
-        "year_2026_with_mirrors": 653,
-        "last_month": 14,
-        "last_week": 3,
-        "last_day": 1
+        "year_2026": 134,
+        "year_2026_with_mirrors": 642,
+        "last_month": 13,
+        "last_week": 2,
+        "last_day": 0
       },
       "test_result": {
         "status": "failed",
@@ -31891,11 +31891,11 @@
       "latest_release_date": "2024-12-13T14:59:26.769903Z",
       "downloads": {
         "lifetime": 90000,
-        "year_2026": 13644,
-        "year_2026_with_mirrors": 14302,
-        "last_month": 3370,
-        "last_week": 897,
-        "last_day": 87
+        "year_2026": 13806,
+        "year_2026_with_mirrors": 14468,
+        "last_month": 3383,
+        "last_week": 953,
+        "last_day": 151
       },
       "test_result": {
         "status": "failed",
@@ -36396,11 +36396,11 @@
       "latest_release_date": "2019-11-15T09:43:44.383967Z",
       "downloads": {
         "lifetime": 30000,
-        "year_2026": 137,
-        "year_2026_with_mirrors": 523,
-        "last_month": 19,
-        "last_week": 4,
-        "last_day": 1
+        "year_2026": 134,
+        "year_2026_with_mirrors": 525,
+        "last_month": 17,
+        "last_week": 1,
+        "last_day": 0
       },
       "test_result": {
         "status": "failed",
@@ -38139,10 +38139,10 @@
       "latest_release_date": "2021-06-15T08:53:29.302707Z",
       "downloads": {
         "lifetime": 26000,
-        "year_2026": 340,
-        "year_2026_with_mirrors": 1355,
-        "last_month": 45,
-        "last_week": 12,
+        "year_2026": 336,
+        "year_2026_with_mirrors": 1362,
+        "last_month": 43,
+        "last_week": 10,
         "last_day": 1
       },
       "test_result": {
@@ -39914,11 +39914,11 @@
       "latest_release_date": "2023-04-28T08:41:08.501629Z",
       "downloads": {
         "lifetime": 22000,
-        "year_2026": 602,
-        "year_2026_with_mirrors": 1568,
-        "last_month": 103,
-        "last_week": 22,
-        "last_day": 3
+        "year_2026": 595,
+        "year_2026_with_mirrors": 1569,
+        "last_month": 100,
+        "last_week": 14,
+        "last_day": 2
       },
       "test_result": {
         "status": "failed",
@@ -42073,10 +42073,10 @@
       "latest_release_date": "2018-12-05T05:19:23.764153Z",
       "downloads": {
         "lifetime": 21000,
-        "year_2026": 207,
-        "year_2026_with_mirrors": 409,
-        "last_month": 27,
-        "last_week": 6,
+        "year_2026": 200,
+        "year_2026_with_mirrors": 401,
+        "last_month": 25,
+        "last_week": 4,
         "last_day": 1
       },
       "test_result": {
@@ -44135,11 +44135,11 @@
       "latest_release_date": "2018-11-17T09:40:39.333218Z",
       "downloads": {
         "lifetime": 19000,
-        "year_2026": 153,
-        "year_2026_with_mirrors": 641,
-        "last_month": 39,
-        "last_week": 15,
-        "last_day": 4
+        "year_2026": 149,
+        "year_2026_with_mirrors": 650,
+        "last_month": 36,
+        "last_week": 9,
+        "last_day": 0
       },
       "test_result": {
         "status": "failed",
@@ -46181,10 +46181,10 @@
       "latest_release_date": "2023-03-30T19:55:03.679535Z",
       "downloads": {
         "lifetime": 16000,
-        "year_2026": 0,
-        "year_2026_with_mirrors": 0,
-        "last_month": 41,
-        "last_week": 8,
+        "year_2026": 228,
+        "year_2026_with_mirrors": 1124,
+        "last_month": 39,
+        "last_week": 7,
         "last_day": 1
       },
       "test_result": {
@@ -47828,11 +47828,11 @@
       "latest_release_date": "2024-10-24T18:12:33.324166Z",
       "downloads": {
         "lifetime": 15000,
-        "year_2026": 684,
-        "year_2026_with_mirrors": 1052,
-        "last_month": 25,
+        "year_2026": 655,
+        "year_2026_with_mirrors": 1028,
+        "last_month": 23,
         "last_week": 4,
-        "last_day": 2
+        "last_day": 1
       },
       "test_result": {
         "status": "failed",
@@ -50287,11 +50287,11 @@
       "latest_release_date": "2020-12-11T04:57:59.416660Z",
       "downloads": {
         "lifetime": 15000,
-        "year_2026": 3184,
-        "year_2026_with_mirrors": 3671,
-        "last_month": 292,
-        "last_week": 5,
-        "last_day": 1
+        "year_2026": 3172,
+        "year_2026_with_mirrors": 3676,
+        "last_month": 290,
+        "last_week": 3,
+        "last_day": 0
       },
       "test_result": {
         "status": "failed",
@@ -52348,11 +52348,11 @@
       "latest_release_date": "2024-11-21T08:06:28.568669Z",
       "downloads": {
         "lifetime": 12000,
-        "year_2026": 3328,
-        "year_2026_with_mirrors": 4277,
-        "last_month": 331,
-        "last_week": 6,
-        "last_day": 1
+        "year_2026": 3305,
+        "year_2026_with_mirrors": 4245,
+        "last_month": 326,
+        "last_week": 5,
+        "last_day": 0
       },
       "test_result": {
         "status": "failed",
@@ -54766,11 +54766,11 @@
       "latest_release_date": "2023-02-15T07:30:50.094989Z",
       "downloads": {
         "lifetime": 11000,
-        "year_2026": 860,
-        "year_2026_with_mirrors": 1198,
-        "last_month": 161,
-        "last_week": 37,
-        "last_day": 1
+        "year_2026": 826,
+        "year_2026_with_mirrors": 1169,
+        "last_month": 157,
+        "last_week": 19,
+        "last_day": 2
       },
       "test_result": {
         "status": "failed",
@@ -59024,11 +59024,11 @@
       "latest_release_date": "2020-05-13T11:34:54.862578Z",
       "downloads": {
         "lifetime": 7000,
-        "year_2026": 149,
-        "year_2026_with_mirrors": 461,
-        "last_month": 33,
-        "last_week": 11,
-        "last_day": 1
+        "year_2026": 144,
+        "year_2026_with_mirrors": 463,
+        "last_month": 29,
+        "last_week": 9,
+        "last_day": 0
       },
       "test_result": {
         "status": "failed",
@@ -61086,11 +61086,11 @@
       "latest_release_date": "2022-03-17T11:02:26.803964Z",
       "downloads": {
         "lifetime": 6000,
-        "year_2026": 170,
-        "year_2026_with_mirrors": 439,
-        "last_month": 29,
-        "last_week": 6,
-        "last_day": 1
+        "year_2026": 169,
+        "year_2026_with_mirrors": 444,
+        "last_month": 28,
+        "last_week": 3,
+        "last_day": 0
       },
       "test_result": {
         "status": "failed",
@@ -63206,11 +63206,11 @@
       "latest_release_date": "2023-08-08T18:41:52.624361Z",
       "downloads": {
         "lifetime": 5000,
-        "year_2026": 68,
-        "year_2026_with_mirrors": 386,
+        "year_2026": 67,
+        "year_2026_with_mirrors": 380,
         "last_month": 10,
         "last_week": 3,
-        "last_day": 1
+        "last_day": 0
       },
       "test_result": {
         "status": "failed",
@@ -65267,11 +65267,11 @@
       "latest_release_date": "2024-06-28T14:56:29.573971Z",
       "downloads": {
         "lifetime": 2000,
-        "year_2026": 122,
-        "year_2026_with_mirrors": 350,
+        "year_2026": 119,
+        "year_2026_with_mirrors": 349,
         "last_month": 22,
-        "last_week": 2,
-        "last_day": 0
+        "last_week": 3,
+        "last_day": 2
       },
       "test_result": {
         "status": "failed",
@@ -67701,10 +67701,10 @@
       "latest_release_date": null,
       "downloads": {
         "lifetime": 177000,
-        "year_2026": 8751,
-        "year_2026_with_mirrors": 8810,
+        "year_2026": 8032,
+        "year_2026_with_mirrors": 8089,
         "last_month": 8,
-        "last_week": 4,
+        "last_week": 0,
         "last_day": 0
       },
       "test_result": {
@@ -69747,11 +69747,11 @@
       "latest_release_date": "2020-02-06T08:29:31.145535Z",
       "downloads": {
         "lifetime": 105000,
-        "year_2026": 179,
-        "year_2026_with_mirrors": 1408,
-        "last_month": 41,
-        "last_week": 10,
-        "last_day": 1
+        "year_2026": 176,
+        "year_2026_with_mirrors": 1416,
+        "last_month": 35,
+        "last_week": 6,
+        "last_day": 0
       },
       "test_result": {
         "status": "defunct",
@@ -71793,8 +71793,8 @@
       "latest_release_date": "2021-06-07T05:18:36.397189Z",
       "downloads": {
         "lifetime": 61000,
-        "year_2026": 496,
-        "year_2026_with_mirrors": 1048,
+        "year_2026": 487,
+        "year_2026_with_mirrors": 1042,
         "last_month": 59,
         "last_week": 17,
         "last_day": 1
@@ -73039,11 +73039,11 @@
       "latest_release_date": "2022-03-13T17:34:11.345633Z",
       "downloads": {
         "lifetime": 18000,
-        "year_2026": 0,
-        "year_2026_with_mirrors": 0,
-        "last_month": 202,
-        "last_week": 30,
-        "last_day": 3
+        "year_2026": 836,
+        "year_2026_with_mirrors": 1211,
+        "last_month": 205,
+        "last_week": 20,
+        "last_day": 4
       },
       "test_result": {
         "status": "defunct",
@@ -74238,10 +74238,10 @@
       "latest_release_date": "2022-07-14T16:50:18.714468Z",
       "downloads": {
         "lifetime": 2000,
-        "year_2026": 0,
-        "year_2026_with_mirrors": 0,
-        "last_month": 18,
-        "last_week": 4,
+        "year_2026": 100,
+        "year_2026_with_mirrors": 310,
+        "last_month": 17,
+        "last_week": 3,
         "last_day": 0
       },
       "test_result": {

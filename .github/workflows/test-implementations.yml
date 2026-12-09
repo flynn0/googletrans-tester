@@ -38,9 +38,9 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Run Harness Test Suite
+      - name: Run Harness Unit & Config Tests
         run: |
-          pytest tests/ -v
+          pytest tests/ -v --ignore=tests/test_defunct_handling.py --ignore=tests/test_sync_dashboard.py
 
       - name: Fetch Telemetry & Statistics
         run: |
@@ -57,6 +57,10 @@ jobs:
       - name: Synchronize Dashboard Data
         run: |
           python scripts/sync_dashboard_data.py
+
+      - name: Validate Generated Results & Full Test Suite
+        run: |
+          pytest tests/ -v
 
       - name: Commit and Push Updated Results
         run: |

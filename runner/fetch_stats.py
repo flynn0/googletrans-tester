@@ -12,6 +12,7 @@ import logging
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -26,14 +27,68 @@ HEADERS = {
     "User-Agent": "googletrans-tester-stats/1.0 (+https://github.com/flynn0/googletrans-tester)"
 }
 
-
-def fetch_url(url, timeout=12):
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+RETRYABLE_HTTP_CODES = {429, 500, 502, 503, 504}
+PYPISTATS_MIN_INTERVAL_SEC = 1.1
+_last_pypistats_request_at = 0.0
 
 
-def fetch_pypi_meta(package_name):
+def _throttle_pypistats(min_interval=PYPISTATS_MIN_INTERVAL_SEC):
+    """Ensure consecutive pypistats.org requests respect its 60 req/min rate limit."""
+    global _last_pypistats_request_at
+    now = time.monotonic()
+    elapsed = now - _last_pypistats_request_at
+    if _last_pypistats_request_at > 0 and elapsed < min_interval:
+        time.sleep(min_interval - elapsed)
+    _last_pypistats_request_at = time.monotonic()
+
+
+def _parse_retry_after(headers, default_delay):
+    """Parse numeric Retry-After header if present, falling back to default_delay."""
+    if not headers:
+        return default_delay
+    raw = headers.get("Retry-After")
+    if not raw:
+        return default_delay
+    try:
+        return max(float(raw), default_delay)
+    except ValueError:
+        return default_delay
+
+
+def fetch_url(url, timeout=12, max_retries=3, base_delay=1.5):
+    """Fetch a URL with retries and backoff for rate limits (429) and transient errors."""
+    last_exc = None
+    for attempt in range(max_retries + 1):
+        if "pypistats.org" in url:
+            _throttle_pypistats()
+        req = urllib.request.Request(url, headers=HEADERS)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as e:
+            last_exc = e
+            if e.code not in RETRYABLE_HTTP_CODES or attempt == max_retries:
+                raise
+            delay = _parse_retry_after(e.headers, base_delay * (2 ** attempt))
+            logging.warning(
+                "HTTP %d for %s (attempt %d/%d); retrying in %.1fs",
+                e.code, url, attempt + 1, max_retries + 1, delay,
+            )
+            time.sleep(delay)
+        except (urllib.error.URLError, TimeoutError) as e:
+            last_exc = e
+            if attempt == max_retries:
+                raise
+            delay = base_delay * (2 ** attempt)
+            logging.warning(
+                "Network error for %s (attempt %d/%d): %s; retrying in %.1fs",
+                url, attempt + 1, max_retries + 1, e, delay,
+            )
+            time.sleep(delay)
+    raise last_exc
+
+
+def fetch_pypi_meta(package_name, prev_entry=None):
     url = f"https://pypi.org/pypi/{package_name}/json"
     try:
         raw = fetch_url(url)
@@ -56,6 +111,15 @@ def fetch_pypi_meta(package_name):
         }
     except Exception as e:
         logging.warning("PyPI fetch error for %s: %s", package_name, e)
+        if prev_entry and prev_entry.get("latest_version") not in (None, "unknown"):
+            logging.info("Preserving cached PyPI metadata for %s", package_name)
+            return {
+                "latest_version": prev_entry.get("latest_version"),
+                "latest_release_date": prev_entry.get("latest_release_date"),
+                "summary": prev_entry.get("summary"),
+                "author": prev_entry.get("author"),
+                "project_url": prev_entry.get("pypi_url", f"https://pypi.org/project/{package_name}/"),
+            }
         return {
             "latest_version": "unknown",
             "latest_release_date": None,
@@ -63,9 +127,10 @@ def fetch_pypi_meta(package_name):
         }
 
 
-def fetch_pepy_lifetime(package_name):
+def fetch_pepy_lifetime(package_name, prev_lifetime=0):
     """
     Fetches lifetime downloads from pepy.tech by inspecting project data or badge fallback.
+    Falls back to prev_lifetime if both lookups fail.
     """
     url = f"https://pepy.tech/projects/{package_name}"
     try:
@@ -88,6 +153,9 @@ def fetch_pepy_lifetime(package_name):
     except Exception as e:
         logging.warning("pepy.tech badge fetch error for %s: %s", package_name, e)
 
+    if prev_lifetime:
+        logging.info("Preserving cached pepy.tech lifetime downloads (%d) for %s", prev_lifetime, package_name)
+        return prev_lifetime
     return 0
 
 
@@ -106,13 +174,15 @@ def parse_metric_suffix(s):
         return 0
 
 
-def fetch_pypistats(package_name):
+def fetch_pypistats(package_name, prev_entry=None):
+    """Fetch recent and 2026 overall downloads from pypistats.org, preserving cached values on error."""
+    prev = prev_entry or {}
     res = {
-        "last_day": 0,
-        "last_week": 0,
-        "last_month": 0,
-        "downloads_2026": 0,
-        "downloads_2026_with_mirrors": 0
+        "last_day": prev.get("downloads_last_day", 0) or 0,
+        "last_week": prev.get("downloads_last_week", 0) or 0,
+        "last_month": prev.get("downloads_last_month", 0) or 0,
+        "downloads_2026": prev.get("downloads_2026", 0) or 0,
+        "downloads_2026_with_mirrors": prev.get("downloads_2026_with_mirrors", 0) or 0,
     }
 
     # 1. Recent downloads
@@ -125,7 +195,7 @@ def fetch_pypistats(package_name):
         res["last_week"] = recent_data.get("last_week", 0)
         res["last_month"] = recent_data.get("last_month", 0)
     except Exception as e:
-        logging.warning("pypistats recent error for %s: %s", package_name, e)
+        logging.warning("pypistats recent error for %s (preserving cached=%s): %s", package_name, bool(prev), e)
 
     # 2. Overall downloads for 2026
     try:
@@ -138,9 +208,21 @@ def fetch_pypistats(package_name):
         res["downloads_2026"] = d2026_nomirror
         res["downloads_2026_with_mirrors"] = d2026_withmirror
     except Exception as e:
-        logging.warning("pypistats overall error for %s: %s", package_name, e)
+        logging.warning("pypistats overall error for %s (preserving cached=%s): %s", package_name, bool(prev), e)
 
     return res
+
+
+def _load_existing_stats():
+    if not OUTPUT_FILE.exists():
+        return {}
+    try:
+        with open(OUTPUT_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, dict) else {}
+    except Exception as e:
+        logging.warning("Could not load existing stats cache %s: %s", OUTPUT_FILE, e)
+        return {}
 
 
 def collect_all_stats():
@@ -151,20 +233,23 @@ def collect_all_stats():
     with open(PACKAGES_FILE, "r", encoding="utf-8") as f:
         packages = json.load(f)
 
+    prev_stats = _load_existing_stats()
     stats = {}
     now_iso = datetime.now(timezone.utc).isoformat()
 
     for pkg_meta in packages:
         pypi_name = pkg_meta["pypi_name"]
+        prev_entry = prev_stats.get(pypi_name)
         logging.info("Fetching stats for %s...", pypi_name)
 
-        pypi_info = fetch_pypi_meta(pypi_name)
+        pypi_info = fetch_pypi_meta(pypi_name, prev_entry=prev_entry)
         time.sleep(0.2)  # courteous rate-limiting
 
-        pepy_lifetime = fetch_pepy_lifetime(pypi_name)
+        prev_lifetime = (prev_entry or {}).get("downloads_lifetime", 0) or 0
+        pepy_lifetime = fetch_pepy_lifetime(pypi_name, prev_lifetime=prev_lifetime)
         time.sleep(0.2)
 
-        pypistats_data = fetch_pypistats(pypi_name)
+        pypistats_data = fetch_pypistats(pypi_name, prev_entry=prev_entry)
         time.sleep(0.2)
 
         stats[pypi_name] = {
