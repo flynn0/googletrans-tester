@@ -113,6 +113,8 @@ Fetches:
 - Total lifetime downloads from pepy.tech.
 - 2026 total downloads and last month downloads from pypistats.org.
 
+Includes `1.1s` pacing for `pypistats.org` (`60 req/min` limit), `Retry-After` / exponential backoff retries for HTTP `429` and `5xx`/network errors, and cached `data/stats.json` fallback so failed lookups do not overwrite metrics with `0`.
+
 ### 2. Run Implementation Tests
 ```bash
 python3 runner/run_matrix.py
@@ -144,7 +146,7 @@ npm run preview
 
 1. **`test-implementations.yml` (`.github/workflows/test-implementations.yml`)**:
    - Triggered daily at `20:17 UTC` (`17 20 * * *`) externally via the Cloudflare Worker in `worker/` calling GitHub's `workflow_dispatch` API (and supports manual runs via `workflow_dispatch`).
-   - Runs test matrix across implementations and collects latest statistics.
+   - Runs unit/config tests before fetching telemetry (`--ignore=tests/test_defunct_handling.py --ignore=tests/test_sync_dashboard.py`), runs `fetch_stats.py`, `run_matrix.py`, and `sync_dashboard_data.py`, then runs the full `pytest tests/ -v` suite before committing and pushing updated data.
    - Commits updated `data/latest_results.json` and triggers dashboard deployment.
 
 2. **`deploy-pages.yml` (`.github/workflows/deploy-pages.yml`)**:

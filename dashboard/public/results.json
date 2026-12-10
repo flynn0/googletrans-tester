@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T23:53:02.526848+00:00",
+  "generated_at": "2026-12-10T00:00:29.371127+00:00",
   "metadata": {
     "title": "Googletrans Implementations & Forks Live Matrix",
-    "version": "v0.1.6",
-    "release_url": "https://github.com/flynn0/googletrans-tester/releases/tag/v0.1.6",
+    "version": "v0.1.7",
+    "release_url": "https://github.com/flynn0/googletrans-tester/releases/tag/v0.1.7",
     "repository": "https://github.com/flynn0/googletrans-tester",
     "inspiration_repos": [
       "https://github.com/aikenf/googletrans-all",

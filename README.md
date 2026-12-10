@@ -2,7 +2,7 @@
 
 [![Test Implementations Matrix](https://github.com/flynn0/googletrans-tester/actions/workflows/test-implementations.yml/badge.svg)](https://github.com/flynn0/googletrans-tester/actions/workflows/test-implementations.yml)
 [![Deploy Dashboard to GitHub Pages](https://github.com/flynn0/googletrans-tester/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/flynn0/googletrans-tester/actions/workflows/deploy-pages.yml)
-[![Latest Release](https://img.shields.io/github/v/release/flynn0/googletrans-tester?color=blue)](https://github.com/flynn0/googletrans-tester/releases/tag/v0.1.6)
+[![Latest Release](https://img.shields.io/github/v/release/flynn0/googletrans-tester?color=blue)](https://github.com/flynn0/googletrans-tester/releases/tag/v0.1.7)
 
 An agentic multi-target testing harness, statistical telemetry collector, and interactive Vite dashboard for validating and comparing **all 37 major PyPI packages and forks** of the Python `googletrans` ecosystem.
 
@@ -188,6 +188,8 @@ Fetches:
 - Lifetime total downloads from pepy.tech.
 - 2026 total downloads and last month downloads from pypistats.org.
 
+`fetch_stats.py` paces `pypistats.org` requests (`1.1s` minimum interval) to stay within its `60 req/min` limit, retries HTTP `429` / `5xx` and transient network errors with exponential backoff (honoring `Retry-After` headers), and preserves previously cached [`data/stats.json`](./data/stats.json) values on fetch failures instead of overwriting them with `0`.
+
 ### 2. Run Test Matrix
 ```bash
 # Test all 37 packages
@@ -216,13 +218,22 @@ Or run everything with the helper script:
 
 1. **`test-implementations.yml`**:
    - Triggered daily at `20:17 UTC` (`17 20 * * *`) externally via the Cloudflare Worker in [`worker/`](./worker/README.md) calling GitHub's `workflow_dispatch` API (and supports manual runs via `workflow_dispatch`).
-   - Runs test matrix across all 37 implementations and collects latest statistics.
-   - Commits updated telemetry data and automatically builds & deploys the dashboard to GitHub Pages.
+   - Runs unit and config tests first (`pytest tests/ -v --ignore=tests/test_defunct_handling.py --ignore=tests/test_sync_dashboard.py`), then fetches stats, runs the test matrix across all 37 implementations, and synchronizes dashboard data.
+   - Runs the full `pytest tests/ -v` validation suite on the freshly generated payloads before committing updated telemetry data and triggering dashboard deployment.
 
 2. **`deploy-pages.yml`**:
    - Runs on push to `main` and manual dispatch.
    - Builds Vite application in `dashboard/` with relative base path `./`.
    - Deploys static site to GitHub Pages using official GitHub Actions Pages deployer.
+
+---
+
+## 📋 Release Notes (`v0.1.7`)
+
+See [`CHANGELOG.md`](./CHANGELOG.md) for full release notes, including:
+- **Telemetry Hardening:** Rate-limit pacing (`pypistats.org`), `Retry-After` backoff on HTTP `429`/transient errors, and cached-value preservation in `runner/fetch_stats.py`.
+- **CI Workflow Resilience:** Two-phase `pytest` ordering in `.github/workflows/test-implementations.yml` so stale committed results cannot deadlock telemetry refreshes while invalid fresh outputs still block pushes.
+- **Test Coverage & Dashboard Sync:** Added unit tests for retry/cache-fallback behavior in `tests/test_runner_helpers.py` and updated dashboard release metadata to `v0.1.7`.
 
 ---
 
