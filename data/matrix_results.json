@@ -1,15 +1,15 @@
 {
   "summary": {
     "total": 37,
-    "passed": 11,
-    "failed": 26,
+    "passed": 14,
+    "failed": 23,
     "defunct": 5,
-    "timestamp": "2026-12-29T20:22:45.739798+00:00"
+    "timestamp": "2026-12-30T20:23:18.665919+00:00"
   },
   "results": {
     "googletrans": {
       "package_name": "googletrans",
-      "timestamp": "2026-12-29T20:19:35Z",
+      "timestamp": "2026-12-30T20:19:05Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -25,20 +25,21 @@
           "details": "Imported googletrans (version: 3.4.0)"
         },
         "translate_en_de": {
-          "status": "failed",
-          "latency_ms": 443.8,
-          "result": "Hello world",
-          "error": "Untranslated echo output: 'Hello world'"
+          "status": "passed",
+          "latency_ms": 303.24,
+          "result": "Hallo Welt",
+          "error": null,
+          "details": "Verified async (Translator) implementation"
         },
         "detect_language": {
           "status": "passed",
-          "latency_ms": 474.1,
-          "result": "en",
+          "latency_ms": 58.27,
+          "result": "fr",
           "error": null
         }
       },
-      "overall_status": "failed",
-      "error_summary": "Untranslated echo output: 'Hello world'",
+      "overall_status": "passed",
+      "error_summary": null,
       "installed_version": "4.0.2",
       "implementations": {
         "async": {
@@ -47,16 +48,16 @@
           "import_syntax": "from googletrans import Translator",
           "call_syntax": "translator = Translator(); res = await translator.translate('Hello world', dest='de')",
           "notes": "Modern asynchronous implementation (Translator)",
-          "translate_status": "failed",
-          "translate_latency_ms": 443.8,
-          "translate_result": "Hello world",
+          "translate_status": "passed",
+          "translate_latency_ms": 303.24,
+          "translate_result": "Hallo Welt",
           "detect_status": "passed",
-          "detect_latency_ms": 474.1,
-          "detect_result": "en",
-          "error": "Untranslated echo output: 'Hello world'"
+          "detect_latency_ms": 58.27,
+          "detect_result": "fr",
+          "error": null
         }
       },
-      "elapsed_sec": 8.74,
+      "elapsed_sec": 8.61,
       "package_id": "googletrans",
       "description": "The original and most widespread unofficial Google Translate API library.",
       "pypi_url": "https://pypi.org/project/googletrans/",
@@ -64,7 +65,7 @@
     },
     "googletrans-curl": {
       "package_name": "googletrans-curl",
-      "timestamp": "2026-12-29T20:19:42Z",
+      "timestamp": "2026-12-30T20:19:15Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -81,14 +82,14 @@
         },
         "translate_en_de": {
           "status": "passed",
-          "latency_ms": 81.75,
+          "latency_ms": 99.0,
           "result": "Hallo Welt",
           "error": null,
           "details": "Verified both async (Translator) and sync (SyncTranslator) implementations"
         },
         "detect_language": {
           "status": "passed",
-          "latency_ms": 52.65,
+          "latency_ms": 42.85,
           "result": "fr",
           "error": null
         }
@@ -104,10 +105,10 @@
           "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous drop-in replacement compatible with older googletrans v3.x workflows",
           "translate_status": "passed",
-          "translate_latency_ms": 97.17,
+          "translate_latency_ms": 98.29,
           "translate_result": "Hallo Welt",
           "detect_status": "passed",
-          "detect_latency_ms": 48.31,
+          "detect_latency_ms": 57.68,
           "detect_result": "fr",
           "error": null
         },
@@ -118,15 +119,15 @@
           "call_syntax": "translator = Translator(); res = await translator.translate('Hello world', dest='de')",
           "notes": "Modern asynchronous implementation (Translator)",
           "translate_status": "passed",
-          "translate_latency_ms": 81.75,
+          "translate_latency_ms": 99.0,
           "translate_result": "Hallo Welt",
           "detect_status": "passed",
-          "detect_latency_ms": 52.65,
+          "detect_latency_ms": 42.85,
           "detect_result": "fr",
           "error": null
         }
       },
-      "elapsed_sec": 6.24,
+      "elapsed_sec": 9.31,
       "package_id": "googletrans-curl",
       "description": "Modern fork utilizing curl-cffi and httpx[http2]; supports both v4.x async Translator and v3.x SyncTranslator.",
       "pypi_url": "https://pypi.org/project/googletrans-curl/",
@@ -134,7 +135,7 @@
     },
     "googletrans-py": {
       "package_name": "googletrans-py",
-      "timestamp": "2026-12-29T20:19:47Z",
+      "timestamp": "2026-12-30T20:19:23Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -151,14 +152,14 @@
         },
         "translate_en_de": {
           "status": "passed",
-          "latency_ms": 86.81,
+          "latency_ms": 125.52,
           "result": "Hallo Welt",
           "error": null,
           "details": "Verified sync (Translator) implementation"
         },
         "detect_language": {
           "status": "passed",
-          "latency_ms": 88.54,
+          "latency_ms": 894.67,
           "result": "fr",
           "error": null
         }
@@ -174,15 +175,15 @@
           "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (Translator)",
           "translate_status": "passed",
-          "translate_latency_ms": 86.81,
+          "translate_latency_ms": 125.52,
           "translate_result": "Hallo Welt",
           "detect_status": "passed",
-          "detect_latency_ms": 88.54,
+          "detect_latency_ms": 894.67,
           "detect_result": "fr",
           "error": null
         }
       },
-      "elapsed_sec": 5.2,
+      "elapsed_sec": 8.85,
       "package_id": "googletrans-py",
       "description": "Fork packaging synchronous 4.0.0 API.",
       "pypi_url": "https://pypi.org/project/googletrans-py/",
@@ -190,7 +191,7 @@
     },
     "googletrans-py39": {
       "package_name": "googletrans-py39",
-      "timestamp": "2026-12-29T20:19:52Z",
+      "timestamp": "2026-12-30T20:19:31Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -207,14 +208,14 @@
         },
         "translate_en_de": {
           "status": "passed",
-          "latency_ms": 91.67,
+          "latency_ms": 146.47,
           "result": "Hallo Welt",
           "error": null,
           "details": "Verified sync (Translator) implementation"
         },
         "detect_language": {
           "status": "passed",
-          "latency_ms": 104.29,
+          "latency_ms": 108.41,
           "result": "fr",
           "error": null
         }
@@ -230,15 +231,15 @@
           "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (Translator)",
           "translate_status": "passed",
-          "translate_latency_ms": 91.67,
+          "translate_latency_ms": 146.47,
           "translate_result": "Hallo Welt",
           "detect_status": "passed",
-          "detect_latency_ms": 104.29,
+          "detect_latency_ms": 108.41,
           "detect_result": "fr",
           "error": null
         }
       },
-      "elapsed_sec": 5.35,
+      "elapsed_sec": 7.64,
       "package_id": "googletrans-py39",
       "description": "Python 3.9 compatibility fork.",
       "pypi_url": "https://pypi.org/project/googletrans-py39/",
@@ -246,7 +247,7 @@
     },
     "googletrans-python": {
       "package_name": "googletrans-python",
-      "timestamp": "2026-12-29T20:19:57Z",
+      "timestamp": "2026-12-30T20:19:39Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -263,13 +264,13 @@
         },
         "translate_en_de": {
           "status": "failed",
-          "latency_ms": 404.53,
+          "latency_ms": 531.87,
           "result": null,
           "error": "HTTPError: HTTP Error 429: Too Many Requests"
         },
         "detect_language": {
           "status": "skipped",
-          "latency_ms": 0.0,
+          "latency_ms": 0.01,
           "result": null,
           "error": null,
           "details": "detect() API not provided by this implementation"
@@ -286,16 +287,16 @@
           "call_syntax": "res = translate('Hello world', dest='de')",
           "notes": "Direct function translate",
           "translate_status": "failed",
-          "translate_latency_ms": 404.53,
+          "translate_latency_ms": 531.87,
           "translate_result": null,
           "detect_status": "skipped",
-          "detect_latency_ms": 0.0,
+          "detect_latency_ms": 0.01,
           "detect_result": null,
           "error": "HTTPError: HTTP Error 429: Too Many Requests",
           "detect_details": "detect() API not provided by this implementation"
         }
       },
-      "elapsed_sec": 5.13,
+      "elapsed_sec": 7.52,
       "package_id": "googletrans-python",
       "description": "Alternative wrapper providing direct translate() function.",
       "pypi_url": "https://pypi.org/project/googletrans-python/",
@@ -303,7 +304,7 @@
     },
     "googletrans-sw": {
       "package_name": "googletrans-sw",
-      "timestamp": "2026-12-29T20:20:03Z",
+      "timestamp": "2026-12-30T20:19:47Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -320,14 +321,14 @@
         },
         "translate_en_de": {
           "status": "passed",
-          "latency_ms": 100.37,
+          "latency_ms": 330.92,
           "result": "Hallo Welt",
           "error": null,
           "details": "Verified sync (Translator) implementation"
         },
         "detect_language": {
           "status": "passed",
-          "latency_ms": 122.06,
+          "latency_ms": 95.11,
           "result": "fr",
           "error": null
         }
@@ -343,15 +344,15 @@
           "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (Translator)",
           "translate_status": "passed",
-          "translate_latency_ms": 100.37,
+          "translate_latency_ms": 330.92,
           "translate_result": "Hallo Welt",
           "detect_status": "passed",
-          "detect_latency_ms": 122.06,
+          "detect_latency_ms": 95.11,
           "detect_result": "fr",
           "error": null
         }
       },
-      "elapsed_sec": 5.31,
+      "elapsed_sec": 8.19,
       "package_id": "googletrans-sw",
       "description": "Swahili / customized distribution fork.",
       "pypi_url": "https://pypi.org/project/googletrans-sw/",
@@ -359,7 +360,7 @@
     },
     "googletrans-wheel": {
       "package_name": "googletrans-wheel",
-      "timestamp": "2026-12-29T20:20:08Z",
+      "timestamp": "2026-12-30T20:19:55Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -376,13 +377,13 @@
         },
         "translate_en_de": {
           "status": "failed",
-          "latency_ms": 299.03,
+          "latency_ms": 325.07,
           "result": null,
           "error": "AttributeError: 'NoneType' object has no attribute 'group'"
         },
         "detect_language": {
           "status": "failed",
-          "latency_ms": 197.83,
+          "latency_ms": 198.52,
           "result": null,
           "error": "AttributeError: 'NoneType' object has no attribute 'group'"
         }
@@ -398,16 +399,16 @@
           "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (Translator)",
           "translate_status": "failed",
-          "translate_latency_ms": 299.03,
+          "translate_latency_ms": 325.07,
           "translate_result": null,
           "detect_status": "failed",
-          "detect_latency_ms": 197.83,
+          "detect_latency_ms": 198.52,
           "detect_result": null,
           "error": "AttributeError: 'NoneType' object has no attribute 'group'",
           "detect_error": "AttributeError: 'NoneType' object has no attribute 'group'"
         }
       },
-      "elapsed_sec": 5.82,
+      "elapsed_sec": 8.52,
       "package_id": "googletrans-wheel",
       "description": "Binary wheel build with googletrans_wheel module namespace.",
       "pypi_url": "https://pypi.org/project/googletrans-wheel/",
@@ -415,7 +416,7 @@
     },
     "googletrans-di": {
       "package_name": "googletrans-di",
-      "timestamp": "2026-12-29T20:20:14Z",
+      "timestamp": "2026-12-30T20:20:03Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": false,
@@ -446,7 +447,7 @@
       "overall_status": "failed",
       "error_summary": "Failed to import candidate modules: googletrans_di: No module named 'httpcore' | googletrans: No module named 'googletrans'",
       "installed_version": "4.0.2",
-      "elapsed_sec": 4.77,
+      "elapsed_sec": 7.18,
       "package_id": "googletrans-di",
       "description": "Fork using googletrans_di namespace.",
       "pypi_url": "https://pypi.org/project/googletrans-di/",
@@ -454,7 +455,7 @@
     },
     "googletrans-modified": {
       "package_name": "googletrans-modified",
-      "timestamp": "2026-12-29T20:20:19Z",
+      "timestamp": "2026-12-30T20:20:11Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -470,20 +471,21 @@
           "details": "Imported googletrans (version: 1.1.1)"
         },
         "translate_en_de": {
-          "status": "failed",
-          "latency_ms": 341.35,
-          "result": "Hello world",
-          "error": "Untranslated echo output: 'Hello world'"
+          "status": "passed",
+          "latency_ms": 108.86,
+          "result": "Hallo Welt",
+          "error": null,
+          "details": "Verified sync (Translator) implementation"
         },
         "detect_language": {
           "status": "passed",
-          "latency_ms": 416.54,
-          "result": "en",
+          "latency_ms": 56.08,
+          "result": "fr",
           "error": null
         }
       },
-      "overall_status": "failed",
-      "error_summary": "Untranslated echo output: 'Hello world'",
+      "overall_status": "passed",
+      "error_summary": null,
       "installed_version": "1.1.1",
       "implementations": {
         "sync": {
@@ -492,16 +494,16 @@
           "import_syntax": "from googletrans import Translator",
           "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (Translator)",
-          "translate_status": "failed",
-          "translate_latency_ms": 341.35,
-          "translate_result": "Hello world",
+          "translate_status": "passed",
+          "translate_latency_ms": 108.86,
+          "translate_result": "Hallo Welt",
           "detect_status": "passed",
-          "detect_latency_ms": 416.54,
-          "detect_result": "en",
-          "error": "Untranslated echo output: 'Hello world'"
+          "detect_latency_ms": 56.08,
+          "detect_result": "fr",
+          "error": null
         }
       },
-      "elapsed_sec": 5.85,
+      "elapsed_sec": 7.63,
       "package_id": "googletrans-modified",
       "description": "Modified release with adjusted query handling.",
       "pypi_url": "https://pypi.org/project/googletrans-modified/",
@@ -509,7 +511,7 @@
     },
     "py-googletrans": {
       "package_name": "py-googletrans",
-      "timestamp": "2026-12-29T20:20:25Z",
+      "timestamp": "2026-12-30T20:20:18Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": false,
@@ -522,7 +524,7 @@
         },
         "import": {
           "status": "failed",
-          "details": "googletrans: cannot import name 'ProxiesTypes' from 'httpx._types' (/tmp/test_py_googletrans_35y_6vrz/venv/lib/python3.12/site-packages/httpx/_types.py) | py_googletrans: No module named 'py_googletrans'"
+          "details": "googletrans: cannot import name 'ProxiesTypes' from 'httpx._types' (/tmp/test_py_googletrans_wqw8xs3m/venv/lib/python3.12/site-packages/httpx/_types.py) | py_googletrans: No module named 'py_googletrans'"
         },
         "translate_en_de": {
           "status": "pending",
@@ -538,9 +540,9 @@
         }
       },
       "overall_status": "failed",
-      "error_summary": "Failed to import candidate modules: googletrans: cannot import name 'ProxiesTypes' from 'httpx._types' (/tmp/test_py_googletrans_35y_6vrz/venv/lib/python3.12/site-packages/httpx/_types.py) | py_googletrans: No module named 'py_googletrans'",
+      "error_summary": "Failed to import candidate modules: googletrans: cannot import name 'ProxiesTypes' from 'httpx._types' (/tmp/test_py_googletrans_wqw8xs3m/venv/lib/python3.12/site-packages/httpx/_types.py) | py_googletrans: No module named 'py_googletrans'",
       "installed_version": "4.0.0",
-      "elapsed_sec": 5.02,
+      "elapsed_sec": 6.94,
       "package_id": "py-googletrans",
       "description": "PyPI release published under original py-googletrans repository name.",
       "pypi_url": "https://pypi.org/project/py-googletrans/",
@@ -548,7 +550,7 @@
     },
     "googletrans-wheel2-py": {
       "package_name": "googletrans-wheel2-py",
-      "timestamp": "2026-12-29T20:20:30Z",
+      "timestamp": "2026-12-30T20:20:25Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -565,14 +567,14 @@
         },
         "translate_en_de": {
           "status": "passed",
-          "latency_ms": 88.16,
+          "latency_ms": 108.97,
           "result": "Hallo Welt",
           "error": null,
           "details": "Verified sync (Translator) implementation"
         },
         "detect_language": {
           "status": "passed",
-          "latency_ms": 80.91,
+          "latency_ms": 72.79,
           "result": "fr",
           "error": null
         }
@@ -588,15 +590,15 @@
           "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (Translator)",
           "translate_status": "passed",
-          "translate_latency_ms": 88.16,
+          "translate_latency_ms": 108.97,
           "translate_result": "Hallo Welt",
           "detect_status": "passed",
-          "detect_latency_ms": 80.91,
+          "detect_latency_ms": 72.79,
           "detect_result": "fr",
           "error": null
         }
       },
-      "elapsed_sec": 5.27,
+      "elapsed_sec": 7.18,
       "package_id": "googletrans-wheel2-py",
       "description": "Wheel repackage fork targeting modern python versions.",
       "pypi_url": "https://pypi.org/project/googletrans-wheel2-py/",
@@ -604,7 +606,7 @@
     },
     "googletrans-temp": {
       "package_name": "googletrans-temp",
-      "timestamp": "2026-12-29T20:20:35Z",
+      "timestamp": "2026-12-30T20:20:32Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -621,13 +623,13 @@
         },
         "translate_en_de": {
           "status": "failed",
-          "latency_ms": 245.24,
+          "latency_ms": 286.7,
           "result": null,
           "error": "AttributeError: 'NoneType' object has no attribute 'group'"
         },
         "detect_language": {
           "status": "failed",
-          "latency_ms": 220.64,
+          "latency_ms": 224.35,
           "result": null,
           "error": "AttributeError: 'NoneType' object has no attribute 'group'"
         }
@@ -643,16 +645,16 @@
           "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (Translator)",
           "translate_status": "failed",
-          "translate_latency_ms": 245.24,
+          "translate_latency_ms": 286.7,
           "translate_result": null,
           "detect_status": "failed",
-          "detect_latency_ms": 220.64,
+          "detect_latency_ms": 224.35,
           "detect_result": null,
           "error": "AttributeError: 'NoneType' object has no attribute 'group'",
           "detect_error": "AttributeError: 'NoneType' object has no attribute 'group'"
         }
       },
-      "elapsed_sec": 5.25,
+      "elapsed_sec": 7.24,
       "package_id": "googletrans-temp",
       "description": "Temporary mirror release of googletrans v2.3.0.",
       "pypi_url": "https://pypi.org/project/googletrans-temp/",
@@ -660,7 +662,7 @@
     },
     "googletrans2": {
       "package_name": "googletrans2",
-      "timestamp": "2026-12-29T20:20:40Z",
+      "timestamp": "2026-12-30T20:20:39Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -677,13 +679,13 @@
         },
         "translate_en_de": {
           "status": "failed",
-          "latency_ms": 165.46,
+          "latency_ms": 205.55,
           "result": null,
           "error": "IndexError: list index out of range"
         },
         "detect_language": {
           "status": "failed",
-          "latency_ms": 182.26,
+          "latency_ms": 191.27,
           "result": null,
           "error": "IndexError: list index out of range"
         }
@@ -699,16 +701,16 @@
           "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (Translator)",
           "translate_status": "failed",
-          "translate_latency_ms": 165.46,
+          "translate_latency_ms": 205.55,
           "translate_result": null,
           "detect_status": "failed",
-          "detect_latency_ms": 182.26,
+          "detect_latency_ms": 191.27,
           "detect_result": null,
           "error": "IndexError: list index out of range",
           "detect_error": "IndexError: list index out of range"
         }
       },
-      "elapsed_sec": 5.12,
+      "elapsed_sec": 7.18,
       "package_id": "googletrans2",
       "description": "Alternative distribution tracking the googletrans 2.x branch.",
       "pypi_url": "https://pypi.org/project/googletrans2/",
@@ -754,7 +756,7 @@
     },
     "googletransapi": {
       "package_name": "googletransapi",
-      "timestamp": "2026-12-29T20:20:45Z",
+      "timestamp": "2026-12-30T20:20:46Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -785,7 +787,7 @@
       "overall_status": "failed",
       "error_summary": "Neither Translator class nor translate() function found",
       "installed_version": "1.0.0",
-      "elapsed_sec": 4.72,
+      "elapsed_sec": 6.77,
       "package_id": "googletransapi",
       "description": "Wrapper package providing translation and MP3 audio generation.",
       "pypi_url": "https://pypi.org/project/googletransapi/",
@@ -793,7 +795,7 @@
     },
     "googletransfork": {
       "package_name": "googletransfork",
-      "timestamp": "2026-12-29T20:20:50Z",
+      "timestamp": "2026-12-30T20:20:53Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -810,14 +812,14 @@
         },
         "translate_en_de": {
           "status": "passed",
-          "latency_ms": 94.37,
+          "latency_ms": 127.45,
           "result": "Hallo Welt",
           "error": null,
           "details": "Verified sync (Translator) implementation"
         },
         "detect_language": {
           "status": "passed",
-          "latency_ms": 172.26,
+          "latency_ms": 117.39,
           "result": "fr",
           "error": null
         }
@@ -833,15 +835,15 @@
           "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (Translator)",
           "translate_status": "passed",
-          "translate_latency_ms": 94.37,
+          "translate_latency_ms": 127.45,
           "translate_result": "Hallo Welt",
           "detect_status": "passed",
-          "detect_latency_ms": 172.26,
+          "detect_latency_ms": 117.39,
           "detect_result": "fr",
           "error": null
         }
       },
-      "elapsed_sec": 5.5,
+      "elapsed_sec": 7.39,
       "package_id": "googletransfork",
       "description": "Fork package based on early googletrans release.",
       "pypi_url": "https://pypi.org/project/googletransfork/",
@@ -925,7 +927,7 @@
     },
     "googletranslate-python": {
       "package_name": "googletranslate-python",
-      "timestamp": "2026-12-29T20:20:56Z",
+      "timestamp": "2026-12-30T20:21:01Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -942,7 +944,7 @@
         },
         "translate_en_de": {
           "status": "failed",
-          "latency_ms": 348.37,
+          "latency_ms": 588.49,
           "result": "False",
           "error": "Invalid translation result: False"
         },
@@ -965,7 +967,7 @@
           "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (Translator)",
           "translate_status": "failed",
-          "translate_latency_ms": 348.37,
+          "translate_latency_ms": 588.49,
           "translate_result": "False",
           "detect_status": "skipped",
           "detect_latency_ms": 0.01,
@@ -974,7 +976,7 @@
           "detect_details": "detect() API not provided by this implementation"
         }
       },
-      "elapsed_sec": 6.17,
+      "elapsed_sec": 8.49,
       "package_id": "googletranslate-python",
       "description": "Google Translate client built on top of deep-translator.",
       "pypi_url": "https://pypi.org/project/googletranslate-python/",
@@ -982,7 +984,7 @@
     },
     "googletranslator-new": {
       "package_name": "googletranslator-new",
-      "timestamp": "2026-12-29T20:21:01Z",
+      "timestamp": "2026-12-30T20:21:09Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -999,7 +1001,7 @@
         },
         "translate_en_de": {
           "status": "failed",
-          "latency_ms": 450.82,
+          "latency_ms": 510.96,
           "result": null,
           "error": "IndexError: list index out of range"
         },
@@ -1022,7 +1024,7 @@
           "call_syntax": "translator = GoogleTranslator(); res = await translator.translate('Hello world', dest='de')",
           "notes": "Modern asynchronous implementation (GoogleTranslator)",
           "translate_status": "failed",
-          "translate_latency_ms": 450.82,
+          "translate_latency_ms": 510.96,
           "translate_result": null,
           "detect_status": "skipped",
           "detect_latency_ms": 0.01,
@@ -1037,7 +1039,7 @@
           "call_syntax": "translator = GoogleTranslator(); res = translator.translate_sync('Hello world', dest='de')",
           "notes": "Synchronous translate_sync method on GoogleTranslator",
           "translate_status": "failed",
-          "translate_latency_ms": 529.89,
+          "translate_latency_ms": 478.26,
           "translate_result": null,
           "detect_status": "skipped",
           "detect_latency_ms": 0.01,
@@ -1046,7 +1048,7 @@
           "detect_details": "detect() API not provided by this implementation"
         }
       },
-      "elapsed_sec": 5.93,
+      "elapsed_sec": 7.8,
       "package_id": "googletranslator-new",
       "description": "Convenient Russian/multilingual Google Translator client wrapper.",
       "pypi_url": "https://pypi.org/project/googletranslator-new/",
@@ -1054,7 +1056,7 @@
     },
     "googletranswheel2": {
       "package_name": "googletranswheel2",
-      "timestamp": "2026-12-29T20:21:08Z",
+      "timestamp": "2026-12-30T20:21:17Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -1071,14 +1073,14 @@
         },
         "translate_en_de": {
           "status": "passed",
-          "latency_ms": 91.65,
+          "latency_ms": 116.01,
           "result": "Hallo Welt",
           "error": null,
           "details": "Verified sync (Translator) implementation"
         },
         "detect_language": {
           "status": "passed",
-          "latency_ms": 99.58,
+          "latency_ms": 484.77,
           "result": "fr",
           "error": null
         }
@@ -1094,15 +1096,15 @@
           "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (Translator)",
           "translate_status": "passed",
-          "translate_latency_ms": 91.65,
+          "translate_latency_ms": 116.01,
           "translate_result": "Hallo Welt",
           "detect_status": "passed",
-          "detect_latency_ms": 99.58,
+          "detect_latency_ms": 484.77,
           "detect_result": "fr",
           "error": null
         }
       },
-      "elapsed_sec": 5.35,
+      "elapsed_sec": 7.86,
       "package_id": "googletranswheel2",
       "description": "Repackaged wheel with googletranswheel2 namespace.",
       "pypi_url": "https://pypi.org/project/googletranswheel2/",
@@ -1110,7 +1112,7 @@
     },
     "googletransx": {
       "package_name": "googletransx",
-      "timestamp": "2026-12-29T20:21:13Z",
+      "timestamp": "2026-12-30T20:21:24Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -1127,13 +1129,13 @@
         },
         "translate_en_de": {
           "status": "failed",
-          "latency_ms": 254.18,
+          "latency_ms": 309.74,
           "result": null,
           "error": "AttributeError: 'NoneType' object has no attribute 'group'"
         },
         "detect_language": {
           "status": "failed",
-          "latency_ms": 272.12,
+          "latency_ms": 197.08,
           "result": null,
           "error": "AttributeError: 'NoneType' object has no attribute 'group'"
         }
@@ -1149,16 +1151,16 @@
           "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (Translator)",
           "translate_status": "failed",
-          "translate_latency_ms": 254.18,
+          "translate_latency_ms": 309.74,
           "translate_result": null,
           "detect_status": "failed",
-          "detect_latency_ms": 272.12,
+          "detect_latency_ms": 197.08,
           "detect_result": null,
           "error": "AttributeError: 'NoneType' object has no attribute 'group'",
           "detect_error": "AttributeError: 'NoneType' object has no attribute 'group'"
         }
       },
-      "elapsed_sec": 5.37,
+      "elapsed_sec": 7.36,
       "package_id": "googletransx",
       "description": "Independent fork using the googletransx namespace.",
       "pypi_url": "https://pypi.org/project/googletransx/",
@@ -1166,7 +1168,7 @@
     },
     "vtrans": {
       "package_name": "vtrans",
-      "timestamp": "2026-12-29T20:21:24Z",
+      "timestamp": "2026-12-30T20:21:40Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -1183,13 +1185,13 @@
         },
         "translate_en_de": {
           "status": "failed",
-          "latency_ms": 530.48,
+          "latency_ms": 554.92,
           "result": "Hello world",
           "error": "Untranslated echo output: 'Hello world'"
         },
         "detect_language": {
           "status": "passed",
-          "latency_ms": 362.25,
+          "latency_ms": 575.48,
           "result": "en",
           "error": null
         }
@@ -1205,15 +1207,15 @@
           "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (Translator)",
           "translate_status": "failed",
-          "translate_latency_ms": 530.48,
+          "translate_latency_ms": 554.92,
           "translate_result": "Hello world",
           "detect_status": "passed",
-          "detect_latency_ms": 362.25,
+          "detect_latency_ms": 575.48,
           "detect_result": "en",
           "error": "Untranslated echo output: 'Hello world'"
         }
       },
-      "elapsed_sec": 12.07,
+      "elapsed_sec": 16.34,
       "package_id": "vtrans",
       "description": "Cross-platform self-updating translator supporting up to 130 languages.",
       "pypi_url": "https://pypi.org/project/vtrans/",
@@ -1221,7 +1223,7 @@
     },
     "Flask-Googletrans": {
       "package_name": "Flask-Googletrans",
-      "timestamp": "2026-12-29T20:21:31Z",
+      "timestamp": "2026-12-30T20:21:48Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -1237,20 +1239,21 @@
           "details": "Imported flask_googletrans (version: unknown)"
         },
         "translate_en_de": {
-          "status": "failed",
-          "latency_ms": 404.72,
-          "result": "Hello world",
-          "error": "Untranslated echo output: 'Hello world'"
+          "status": "passed",
+          "latency_ms": 130.33,
+          "result": "Hallo Welt",
+          "error": null,
+          "details": "Verified async (google_translator) implementation"
         },
         "detect_language": {
           "status": "passed",
-          "latency_ms": 255.3,
-          "result": "en",
+          "latency_ms": 46.79,
+          "result": "fr",
           "error": null
         }
       },
-      "overall_status": "failed",
-      "error_summary": "Untranslated echo output: 'Hello world'",
+      "overall_status": "passed",
+      "error_summary": null,
       "installed_version": "0.11",
       "implementations": {
         "async": {
@@ -1259,16 +1262,16 @@
           "import_syntax": "from flask_googletrans import google_translator",
           "call_syntax": "translator = google_translator(); res = await translator.translate('Hello world', dest='de')",
           "notes": "Modern asynchronous implementation (google_translator)",
-          "translate_status": "failed",
-          "translate_latency_ms": 404.72,
-          "translate_result": "Hello world",
+          "translate_status": "passed",
+          "translate_latency_ms": 130.33,
+          "translate_result": "Hallo Welt",
           "detect_status": "passed",
-          "detect_latency_ms": 255.3,
-          "detect_result": "en",
-          "error": "Untranslated echo output: 'Hello world'"
+          "detect_latency_ms": 46.79,
+          "detect_result": "fr",
+          "error": null
         }
       },
-      "elapsed_sec": 6.36,
+      "elapsed_sec": 7.19,
       "package_id": "Flask-Googletrans",
       "description": "Flask web application extension for automated template translation.",
       "pypi_url": "https://pypi.org/project/Flask-Googletrans/",
@@ -1276,7 +1279,7 @@
     },
     "simple-googletrans": {
       "package_name": "simple-googletrans",
-      "timestamp": "2026-12-29T20:21:37Z",
+      "timestamp": "2026-12-30T20:21:56Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -1323,7 +1326,7 @@
           "error": "Init error: Translator.__init__() got an unexpected keyword argument 'proxies'"
         }
       },
-      "elapsed_sec": 5.82,
+      "elapsed_sec": 7.25,
       "package_id": "simple-googletrans",
       "description": "Simple CLI and Python wrapper around googletrans with logging and batching.",
       "pypi_url": "https://pypi.org/project/simple-googletrans/",
@@ -1331,7 +1334,7 @@
     },
     "py-googletrans-html": {
       "package_name": "py-googletrans-html",
-      "timestamp": "2026-12-29T20:21:43Z",
+      "timestamp": "2026-12-30T20:22:02Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -1348,13 +1351,13 @@
         },
         "translate_en_de": {
           "status": "failed",
-          "latency_ms": 213.7,
+          "latency_ms": 256.24,
           "result": null,
           "error": "AttributeError: 'NoneType' object has no attribute 'group'"
         },
         "detect_language": {
           "status": "failed",
-          "latency_ms": 243.88,
+          "latency_ms": 186.02,
           "result": null,
           "error": "AttributeError: 'NoneType' object has no attribute 'group'"
         }
@@ -1370,16 +1373,16 @@
           "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (Translator)",
           "translate_status": "failed",
-          "translate_latency_ms": 213.7,
+          "translate_latency_ms": 256.24,
           "translate_result": null,
           "detect_status": "failed",
-          "detect_latency_ms": 243.88,
+          "detect_latency_ms": 186.02,
           "detect_result": null,
           "error": "AttributeError: 'NoneType' object has no attribute 'group'",
           "detect_error": "AttributeError: 'NoneType' object has no attribute 'group'"
         }
       },
-      "elapsed_sec": 5.76,
+      "elapsed_sec": 6.9,
       "package_id": "py-googletrans-html",
       "description": "Google Translate fork with specialized HTML preservation.",
       "pypi_url": "https://pypi.org/project/py-googletrans-html/",
@@ -1387,7 +1390,7 @@
     },
     "ggtrans": {
       "package_name": "ggtrans",
-      "timestamp": "2026-12-29T20:21:48Z",
+      "timestamp": "2026-12-30T20:22:09Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -1404,13 +1407,13 @@
         },
         "translate_en_de": {
           "status": "failed",
-          "latency_ms": 212.62,
+          "latency_ms": 183.95,
           "result": null,
           "error": "AttributeError: 'NoneType' object has no attribute 'group'"
         },
         "detect_language": {
           "status": "failed",
-          "latency_ms": 284.02,
+          "latency_ms": 237.41,
           "result": null,
           "error": "AttributeError: 'NoneType' object has no attribute 'group'"
         }
@@ -1426,16 +1429,16 @@
           "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (Translator)",
           "translate_status": "failed",
-          "translate_latency_ms": 212.62,
+          "translate_latency_ms": 183.95,
           "translate_result": null,
           "detect_status": "failed",
-          "detect_latency_ms": 284.02,
+          "detect_latency_ms": 237.41,
           "detect_result": null,
           "error": "AttributeError: 'NoneType' object has no attribute 'group'",
           "detect_error": "AttributeError: 'NoneType' object has no attribute 'group'"
         }
       },
-      "elapsed_sec": 5.38,
+      "elapsed_sec": 6.51,
       "package_id": "ggtrans",
       "description": "Lightweight repackage of free Google Translate API for Python.",
       "pypi_url": "https://pypi.org/project/ggtrans/",
@@ -1443,7 +1446,7 @@
     },
     "paraphrase-googletranslate": {
       "package_name": "paraphrase-googletranslate",
-      "timestamp": "2026-12-29T20:21:54Z",
+      "timestamp": "2026-12-30T20:22:16Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -1460,7 +1463,7 @@
         },
         "translate_en_de": {
           "status": "failed",
-          "latency_ms": 65.99,
+          "latency_ms": 99.61,
           "result": "None",
           "error": "Invalid translation result: None"
         },
@@ -1483,7 +1486,7 @@
           "call_syntax": "translator = Paraphraser(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (Paraphraser)",
           "translate_status": "failed",
-          "translate_latency_ms": 65.99,
+          "translate_latency_ms": 99.61,
           "translate_result": "None",
           "detect_status": "skipped",
           "detect_latency_ms": 0.0,
@@ -1492,7 +1495,7 @@
           "detect_details": "detect() API not provided by this implementation"
         }
       },
-      "elapsed_sec": 5.02,
+      "elapsed_sec": 6.54,
       "package_id": "paraphrase-googletranslate",
       "description": "Paraphrasing engine built on top of google-trans-new.",
       "pypi_url": "https://pypi.org/project/paraphrase-googletranslate/",
@@ -1500,7 +1503,7 @@
     },
     "SmallGoogleTranslator": {
       "package_name": "SmallGoogleTranslator",
-      "timestamp": "2026-12-29T20:21:58Z",
+      "timestamp": "2026-12-30T20:22:22Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -1517,7 +1520,7 @@
         },
         "translate_en_de": {
           "status": "failed",
-          "latency_ms": 414.7,
+          "latency_ms": 345.33,
           "result": null,
           "error": "IndexError: list index out of range"
         },
@@ -1540,7 +1543,7 @@
           "call_syntax": "translator = GoogleTranslator(); res = await translator.translate('Hello world', dest='de')",
           "notes": "Modern asynchronous implementation (GoogleTranslator)",
           "translate_status": "failed",
-          "translate_latency_ms": 414.7,
+          "translate_latency_ms": 345.33,
           "translate_result": null,
           "detect_status": "skipped",
           "detect_latency_ms": 0.01,
@@ -1555,7 +1558,7 @@
           "call_syntax": "translator = GoogleTranslator(); res = translator.translate_sync('Hello world', dest='de')",
           "notes": "Synchronous translate_sync method on GoogleTranslator",
           "translate_status": "failed",
-          "translate_latency_ms": 299.91,
+          "translate_latency_ms": 587.58,
           "translate_result": null,
           "detect_status": "skipped",
           "detect_latency_ms": 0.01,
@@ -1564,7 +1567,7 @@
           "detect_details": "detect() API not provided by this implementation"
         }
       },
-      "elapsed_sec": 5.65,
+      "elapsed_sec": 7.19,
       "package_id": "SmallGoogleTranslator",
       "description": "Minimalist async/sync Google Translator library scraping the web endpoint.",
       "pypi_url": "https://pypi.org/project/SmallGoogleTranslator/",
@@ -1572,7 +1575,7 @@
     },
     "cloud-translator": {
       "package_name": "cloud-translator",
-      "timestamp": "2026-12-29T20:22:04Z",
+      "timestamp": "2026-12-30T20:22:30Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -1589,7 +1592,7 @@
         },
         "translate_en_de": {
           "status": "failed",
-          "latency_ms": 0.05,
+          "latency_ms": 0.06,
           "result": null,
           "error": "AttributeError: 'coroutine' object has no attribute 'text'"
         },
@@ -1612,7 +1615,7 @@
           "call_syntax": "translator = GoogleTranslator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (GoogleTranslator)",
           "translate_status": "failed",
-          "translate_latency_ms": 0.05,
+          "translate_latency_ms": 0.06,
           "translate_result": null,
           "detect_status": "skipped",
           "detect_latency_ms": 0.01,
@@ -1621,7 +1624,7 @@
           "detect_details": "detect() API not provided by this implementation"
         }
       },
-      "elapsed_sec": 5.29,
+      "elapsed_sec": 6.94,
       "package_id": "cloud-translator",
       "description": "Unified translation wrapper targeting Google Translate, Baidu, and Tencent.",
       "pypi_url": "https://pypi.org/project/cloud-translator/",
@@ -1629,7 +1632,7 @@
     },
     "gotranslate": {
       "package_name": "gotranslate",
-      "timestamp": "2026-12-29T20:22:09Z",
+      "timestamp": "2026-12-30T20:22:36Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -1646,14 +1649,14 @@
         },
         "translate_en_de": {
           "status": "passed",
-          "latency_ms": 59.28,
+          "latency_ms": 97.11,
           "result": "Hallo Welt",
           "error": null,
           "details": "Verified sync (GoogleTranslator) implementation"
         },
         "detect_language": {
           "status": "passed",
-          "latency_ms": 51.05,
+          "latency_ms": 95.96,
           "result": "fr",
           "error": null
         }
@@ -1669,15 +1672,15 @@
           "call_syntax": "translator = GoogleTranslator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (GoogleTranslator)",
           "translate_status": "passed",
-          "translate_latency_ms": 59.28,
+          "translate_latency_ms": 97.11,
           "translate_result": "Hallo Welt",
           "detect_status": "passed",
-          "detect_latency_ms": 51.05,
+          "detect_latency_ms": 95.96,
           "detect_result": "fr",
           "error": null
         }
       },
-      "elapsed_sec": 4.99,
+      "elapsed_sec": 6.41,
       "package_id": "gotranslate",
       "description": "Lightweight GoogleTranslator library with language detection, details, and emoji flags.",
       "pypi_url": "https://pypi.org/project/gotranslate/",
@@ -1685,7 +1688,7 @@
     },
     "unlimited-machine-translator": {
       "package_name": "unlimited-machine-translator",
-      "timestamp": "2026-12-29T20:22:22Z",
+      "timestamp": "2026-12-30T20:22:52Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -1702,13 +1705,13 @@
         },
         "translate_en_de": {
           "status": "failed",
-          "latency_ms": 484.8,
+          "latency_ms": 705.39,
           "result": null,
           "error": "TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function"
         },
         "detect_language": {
           "status": "skipped",
-          "latency_ms": 0.01,
+          "latency_ms": 0.0,
           "result": null,
           "error": null,
           "details": "detect() API not provided by this implementation"
@@ -1725,16 +1728,16 @@
           "call_syntax": "res = machine_translator_doc('Hello world', dest='de')",
           "notes": "Direct function machine_translator_doc",
           "translate_status": "failed",
-          "translate_latency_ms": 484.8,
+          "translate_latency_ms": 705.39,
           "translate_result": null,
           "detect_status": "skipped",
-          "detect_latency_ms": 0.01,
+          "detect_latency_ms": 0.0,
           "detect_result": null,
           "error": "TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function",
           "detect_details": "detect() API not provided by this implementation"
         }
       },
-      "elapsed_sec": 13.85,
+      "elapsed_sec": 18.06,
       "package_id": "unlimited-machine-translator",
       "description": "Batch document and DataFrame machine translation leveraging Google Translate.",
       "pypi_url": "https://pypi.org/project/unlimited-machine-translator/",
@@ -1742,7 +1745,7 @@
     },
     "mintrans": {
       "package_name": "mintrans",
-      "timestamp": "2026-12-29T20:22:28Z",
+      "timestamp": "2026-12-30T20:23:01Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -1759,10 +1762,10 @@
         },
         "translate_en_de": {
           "status": "passed",
-          "latency_ms": 587.85,
+          "latency_ms": 520.35,
           "result": "Hallo Welt",
           "error": null,
-          "details": "Verified sync (GoogleTranslator) implementation"
+          "details": "Verified both async (AsyncGoogleTranslator) and sync (GoogleTranslator) implementations"
         },
         "detect_language": {
           "status": "passed",
@@ -1781,14 +1784,13 @@
           "import_syntax": "from mintrans import AsyncGoogleTranslator as Translator",
           "call_syntax": "translator = Translator(); res = await translator.translate('Hello world', to_lang='de')",
           "notes": "Asynchronous implementation via AsyncGoogleTranslator",
-          "translate_status": "failed",
-          "translate_latency_ms": 4520.83,
-          "translate_result": null,
-          "detect_status": "skipped",
+          "translate_status": "passed",
+          "translate_latency_ms": 520.35,
+          "translate_result": "Hallo Welt",
+          "detect_status": "passed",
           "detect_latency_ms": 0.01,
-          "detect_result": null,
-          "error": "RateLimitException: Google Translate rate limit reached!",
-          "detect_details": "detect() API not provided by this implementation"
+          "detect_result": "en",
+          "error": null
         },
         "sync": {
           "class": "GoogleTranslator",
@@ -1797,7 +1799,7 @@
           "call_syntax": "translator = GoogleTranslator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous implementation (GoogleTranslator)",
           "translate_status": "passed",
-          "translate_latency_ms": 587.85,
+          "translate_latency_ms": 552.02,
           "translate_result": "Hallo Welt",
           "detect_status": "passed",
           "detect_latency_ms": 0.01,
@@ -1805,7 +1807,7 @@
           "error": null
         }
       },
-      "elapsed_sec": 10.09,
+      "elapsed_sec": 7.6,
       "package_id": "mintrans",
       "description": "Free multi-service translation API wrapper supporting Google Translate, Bing, and DeepL.",
       "pypi_url": "https://pypi.org/project/mintrans/",
@@ -1813,7 +1815,7 @@
     },
     "freetrans-py": {
       "package_name": "freetrans-py",
-      "timestamp": "2026-12-29T20:22:39Z",
+      "timestamp": "2026-12-30T20:23:10Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -1830,14 +1832,14 @@
         },
         "translate_en_de": {
           "status": "passed",
-          "latency_ms": 81.14,
+          "latency_ms": 101.1,
           "result": "Hallo Welt",
           "error": null,
           "details": "Verified both async (Translator) and sync (SyncTranslator) implementations"
         },
         "detect_language": {
           "status": "passed",
-          "latency_ms": 78.37,
+          "latency_ms": 49.49,
           "result": "fr",
           "error": null
         }
@@ -1853,10 +1855,10 @@
           "call_syntax": "translator = Translator(); res = translator.translate('Hello world', dest='de')",
           "notes": "Synchronous drop-in replacement compatible with older googletrans v3.x workflows",
           "translate_status": "passed",
-          "translate_latency_ms": 84.89,
+          "translate_latency_ms": 89.34,
           "translate_result": "Hallo Welt",
           "detect_status": "passed",
-          "detect_latency_ms": 54.87,
+          "detect_latency_ms": 52.68,
           "detect_result": "fr",
           "error": null
         },
@@ -1867,15 +1869,15 @@
           "call_syntax": "translator = Translator(); res = await translator.translate('Hello world', dest='de')",
           "notes": "Modern asynchronous implementation (Translator)",
           "translate_status": "passed",
-          "translate_latency_ms": 81.14,
+          "translate_latency_ms": 101.1,
           "translate_result": "Hallo Welt",
           "detect_status": "passed",
-          "detect_latency_ms": 78.37,
+          "detect_latency_ms": 49.49,
           "detect_result": "fr",
           "error": null
         }
       },
-      "elapsed_sec": 5.98,
+      "elapsed_sec": 8.3,
       "package_id": "freetrans-py",
       "description": "Multi-provider translation library with curl-cffi anti-rate-limiting; supports both async Translator and sync SyncTranslator.",
       "pypi_url": "https://pypi.org/project/freetrans-py/",
@@ -1883,7 +1885,7 @@
     },
     "py-trans": {
       "package_name": "py-trans",
-      "timestamp": "2026-12-29T20:22:44Z",
+      "timestamp": "2026-12-30T20:23:17Z",
       "python_version": "3.12.16",
       "installed": true,
       "import_success": true,
@@ -1900,14 +1902,14 @@
         },
         "translate_en_de": {
           "status": "passed",
-          "latency_ms": 59.5,
+          "latency_ms": 120.01,
           "result": "Hallo Welt",
           "error": null,
           "details": "Verified both async (Async_PyTranslator) and sync (PyTranslator) implementations"
         },
         "detect_language": {
           "status": "passed",
-          "latency_ms": 231.04,
+          "latency_ms": 284.97,
           "result": "en",
           "error": null
         }
@@ -1923,10 +1925,10 @@
           "call_syntax": "translator = Translator(); res = await translator.google('Hello world', dest='de')",
           "notes": "Asynchronous implementation via Async_PyTranslator",
           "translate_status": "passed",
-          "translate_latency_ms": 59.5,
+          "translate_latency_ms": 120.01,
           "translate_result": "Hallo Welt",
           "detect_status": "passed",
-          "detect_latency_ms": 231.04,
+          "detect_latency_ms": 284.97,
           "detect_result": "en",
           "error": null
         },
@@ -1937,15 +1939,15 @@
           "call_syntax": "translator = PyTranslator(); res = translator.google('Hello world', dest='de')",
           "notes": "Synchronous implementation (PyTranslator)",
           "translate_status": "passed",
-          "translate_latency_ms": 54.3,
+          "translate_latency_ms": 68.9,
           "translate_result": "Hallo Welt",
           "detect_status": "passed",
-          "detect_latency_ms": 218.54,
+          "detect_latency_ms": 246.97,
           "detect_result": "en",
           "error": null
         }
       },
-      "elapsed_sec": 5.71,
+      "elapsed_sec": 7.89,
       "package_id": "py-trans",
       "description": "Free translation library supporting multiple providers (Google Translate, Translate Dict) with async and sync support.",
       "pypi_url": "https://pypi.org/project/py-trans/",
